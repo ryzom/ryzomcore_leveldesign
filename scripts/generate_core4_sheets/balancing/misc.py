@@ -4,7 +4,7 @@
 # What the code does with these numbers:
 # - CHARAC_UPGRADE: Characteristic:Modifier is added to the base characteristic when the brick is learnt
 #   (CCharacter::processTrainingBrick), capped at MaxCharacteristicValue (changeCharacteristic). A characteristic point
-#   is PhysicalCharacteristicsFactor score points (60 in patchman/default/entities_game_service.cfg, with
+#   is PhysicalCharacteristicsFactor score points (60 in shard/egs/entities_game_service_gameplay.cfg, with
 #   PhysicalCharacteristicsBaseValue 0): constitution gives hit points, strength stamina, intelligence sap, dexterity
 #   focus; the other four set the regeneration of those scores. The characteristic check at login adds up the
 #   modifiers of the known training bricks (checkCharacAndScoresValues).
@@ -96,7 +96,7 @@ def durabilityBonus(count):
 # Extraction time: the five bonuses together add EXTRACTION_FAMILY_SHARE of the shortest extraction time
 # (ForageExtractionTimeMinGC, 230 cycles): six seconds in all, a quarter more time on a quality 10 source and about a
 # twelfth on a quality 250 one, so the bonus counts most for those who forage low quality materials in quantity.
-EXTRACTION_TIME_MIN_GC = 230.0 # ForageExtractionTimeMinGC in patchman/default/entities_game_service.cfg
+EXTRACTION_TIME_MIN_GC = 230.0 # ForageExtractionTimeMinGC in shard/egs/entities_game_service_gameplay.cfg
 EXTRACTION_FAMILY_SHARE = 0.25
 
 def extractionTimeBonus(count):

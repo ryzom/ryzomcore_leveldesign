@@ -1,7 +1,7 @@
 # The balancing of the special powers and auras (sbrick/power). Ryzom Core's own tuning: no value here comes from the
 # Ryzom Classic data. Every value is a function of the level the brick is made for, measured against the Ring creatures
 # and the EGS settings the Ring balance wrote (balancing_config.py, and printEgsConfiguration in generate_aiaction.py,
-# whose numbers are in patchman's entities_game_service.cfg).
+# whose numbers are in shard/egs/entities_game_service_gameplay.cfg).
 #
 # What the code does with each value is in domains/powers.py; the references are:
 #   score(L)         the hit points of a level L creature, and the hit points, sap, stamina and focus of a level L player
@@ -261,7 +261,7 @@ def fireWallDamage(level):
 
 def thornWallSlow(level):
 	"""% added to the attack latency of every melee attacker for the HitArmsSlowDuration of the EGS, around the 30 %
-	a hit on the arms gives (HitArmsSlowFactor, entities_game_service.cfg)"""
+	a hit on the arms gives (HitArmsSlowFactor, entities_game_service_gameplay.cfg)"""
 	return whole(common.interpolate(level, [ (FIRST_LEVEL["wall"], 20), (MAX_LEVEL, 40) ]))
 
 def waterWallAbsorb(level):

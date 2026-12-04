@@ -199,7 +199,7 @@ def printEgsConfiguration():
 	damagePerLevel = (maxLevelDamage / maxCharacteristic)
 	damagePerLevelFactor = damagePerLevel # * variantBoost["b"]
 	damageAdd = damagePerLevel * minCharacteristic
-	print("entities_game_service.cfg:")
+	print("entities_game_service_gameplay.cfg:")
 	print("MinDamage = " + str(round(damageAdd, 3)) + ";")
 	print("DamageStep = " + str(round(damagePerLevelFactor, 3)) + ";")
 	egsMinDamage = round(damageAdd, 3)

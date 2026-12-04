@@ -57,8 +57,8 @@ WEIGHTS = {
 	# doubles the opponent's attack latency until the next attack: halving what the opponent deals is worth what
 	# doubling one's own damage is, both halve the damage the player takes in the race
 	"BFMH": 1.0,
-	# hits the chosen slot: its armor, and the slot effect of entities_game_service.cfg (2 s stun on the head, stamina
-	# loss on the chest, 8 s slows and debuffs on the limbs), worth about half a doubled hit
+	# hits the chosen slot: its armor, and the slot effect of entities_game_service_gameplay.cfg (2 s stun on the head,
+	# stamina loss on the chest, 8 s slows and debuffs on the limbs), worth about half a doubled hit
 	"AIM": 0.5,
 }
 
@@ -93,7 +93,7 @@ STAMINA_SHARE = 10.0
 # STA_WEIGHT_FACTOR takes StaConst + StaFactor * (weapon weight in kg). Half of the stamina is the constant, so a weapon
 # without craft weight (CGameItem::weight is 0 for a weapon that was not crafted) still pays; the other half grows with
 # the weight, since a heavier weapon hits harder and slower. The reference is a crafted one-handed weapon: 4 kg
-# (SwordWeight and the others in entities_game_service.cfg) times 1 to 2 by its craft, so 6 kg.
+# (SwordWeight and the others in entities_game_service_gameplay.cfg) times 1 to 2 by its craft, so 6 kg.
 REFERENCE_WEAPON_KG = 6.0
 
 def staminaCredit(points):
@@ -110,10 +110,11 @@ def hpCredit(points):
 	"""the hit points an HP credit of these points takes"""
 	return int(round(common.creatureScore(points) / HP_SHARE))
 
-# Weapon wear. A weapon has 100 durability before its craft bonus (*Durability in entities_game_service.cfg) and loses
-# 0.01 with each attack (*WearPerAction): a wear credit of N points takes as much as N attacks do, so forty uses of the
-# 250 point one wear out a base weapon. The code scales the wear by the brick's PowerValue (its own points) against the
-# phrase's whole credit: it takes all of it when it pays alone, and at least half when other credits pay too.
+# Weapon wear. A weapon has 100 durability before its craft bonus (*Durability in entities_game_service_gameplay.cfg)
+# and loses 0.01 with each attack (*WearPerAction): a wear credit of N points takes as much as N attacks do, so forty
+# uses of the 250 point one wear out a base weapon. The code scales the wear by the brick's PowerValue (its own
+# points) against the phrase's whole credit: it takes all of it when it pays alone, and at least half when other
+# credits pay too.
 WEAR_PER_POINT = 0.01
 
 def weaponWear(points):

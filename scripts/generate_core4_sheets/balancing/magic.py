@@ -16,7 +16,7 @@ from balancing import common
 
 MAX_LEVEL = common.MAX_LEVEL
 
-# ---- times, from the EGS configuration (patchman/default/entities_game_service.cfg), not from the bricks
+# ---- times, from the EGS configuration (shard/egs/entities_game_service_gameplay.cfg), not from the bricks
 POST_CAST_LATENCY = 1.0 # PostCastLatency = 10 ticks: every cast is followed by a second before the next action
 LINK_UPDATE_PERIOD = 4.0 # UpdatePeriodFear .. UpdatePeriodDot = 40 ticks: a link pays and is resisted every 4 s
 
