@@ -27148,17 +27148,26 @@ FAME_CULT_NOT_GOOD_FOR_GUILD ()
 
 }
 
-// HASH_VALUE 39CDC4CDB1BD8185
+// HASH_VALUE AAD9FB9BBF0A9929
 FAME_GAIN_CHAR (faction faction, int propagation_type, int points)
 {
-	(propagation_type = 0)
-		fame_gain_char	[You gain $points$ of fame with $faction.da$ $faction$]
+	(propagation_type = 0 & points = 0)
+		fame_gain_char	[You gain fame with $faction.da$ $faction$]
 
-	(propagation_type = 1)
-		fame_gain_char_ally	[You gain $points$ of fame with their allies $faction.da$ $faction$]
+	(propagation_type = 0 & points > 0)
+		fame_gain_char_points	[You gain $points$ of fame with $faction.da$ $faction$]
 
-	(propagation_type = 2)
-		fame_gain_char_enemy	[You gain $points$ of fame with their enemies $faction.da$ $faction$]
+	(propagation_type = 1 & points = 0)
+		fame_gain_char_ally	[You gain fame with their allies $faction.da$ $faction$]
+
+	(propagation_type = 1 & points > 0)
+		fame_gain_char_ally_points	[You gain $points$ of fame with their allies $faction.da$ $faction$]
+
+	(propagation_type = 2 & points = 0)
+		fame_gain_char_enemy	[You gain fame with their enemies $faction.da$ $faction$]
+
+	(propagation_type = 2 & points > 0)
+		fame_gain_char_enemy_points	[You gain $points$ of fame with their enemies $faction.da$ $faction$]
 
 }
 
@@ -27176,17 +27185,26 @@ FAME_GAIN_GUILD (faction faction, int propagation_type)
 
 }
 
-// HASH_VALUE BB304CFABB1EE18A
+// HASH_VALUE 79EBB3C80B4E756E
 FAME_LOST_CHAR (faction faction, int propagation_type, int points)
 {
-	(propagation_type = 0)
-		fame_lost_char	[You lost $points$ of fame with $faction.da$ $faction$]
+	(propagation_type = 0 & points = 0)
+		fame_lost_char	[You lost fame with $faction.da$ $faction$]
 
-	(propagation_type = 1)
-		fame_lost_char_ally	[You lost $points$ of fame with their allies $faction.da$ $faction$]
+	(propagation_type = 0 & points > 0)
+		fame_lost_char_points	[You lost $points$ of fame with $faction.da$ $faction$]
 
-	(propagation_type = 2)
-		fame_lost_char_enemy	[You lost $points$ of fame with their enemies $faction.da$ $faction$]
+	(propagation_type = 1 & points = 0)
+		fame_lost_char_ally	[You lost fame with their allies $faction.da$ $faction$]
+
+	(propagation_type = 1 & points > 0)
+		fame_lost_char_ally_points	[You lost $points$ of fame with their allies $faction.da$ $faction$]
+
+	(propagation_type = 2 & points = 0)
+		fame_lost_char_enemy	[You lost fame with their enemies $faction.da$ $faction$]
+
+	(propagation_type = 2 & points > 0)
+		fame_lost_char_enemy_points	[You lost $points$ of fame with their enemies $faction.da$ $faction$]
 
 }
 

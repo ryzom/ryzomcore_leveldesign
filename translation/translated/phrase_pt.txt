@@ -26323,17 +26323,26 @@ FAME_CULT_NOT_GOOD_FOR_GUILD ()
 ] */
 // Parameter list changed.
 // Clause list changed.
-// HASH_VALUE ECD981627BEB3DEC
-FAME_GAIN_CHAR (faction faction, int propagation_type)
+// HASH_VALUE AAD9FB9BBF0A9929
+FAME_GAIN_CHAR (faction faction, int propagation_type, int points)
 {
-	(propagation_type = 0)
-		fame_gain_char [você ganha fama com  $faction.da$   $faction$  ]
+	(propagation_type = 0 & points = 0)
+		fame_gain_char	[você ganha fama com  $faction.da$   $faction$  ]
 
-	(propagation_type = 1)
-		fame_gain_char_ally [você ganha fama com os aliados deles/delas  $faction.da$   $faction$ ]
+	(propagation_type = 0 & points > 0)
+		fame_gain_char_points	[você ganha $points$ de fama com $faction.da$ $faction$]
 
-	(propagation_type = 2)
-		fame_gain_char_enemy [você ganha fama com os inimigos deles/delas  $faction.da$   $faction$  ]
+	(propagation_type = 1 & points = 0)
+		fame_gain_char_ally	[você ganha fama com os aliados deles/delas  $faction.da$   $faction$ ]
+
+	(propagation_type = 1 & points > 0)
+		fame_gain_char_ally_points	[você ganha $points$ de fama com os aliados deles/delas $faction.da$ $faction$]
+
+	(propagation_type = 2 & points = 0)
+		fame_gain_char_enemy	[você ganha fama com os inimigos deles/delas  $faction.da$   $faction$  ]
+
+	(propagation_type = 2 & points > 0)
+		fame_gain_char_enemy_points	[você ganha $points$ de fama com os inimigos deles/delas $faction.da$ $faction$]
 
 }
 
@@ -26383,17 +26392,26 @@ FAME_GAIN_GUILD (faction faction, int propagation_type)
 ] */
 // Parameter list changed.
 // Clause list changed.
-// HASH_VALUE 32BBF57BC1CDB105
-FAME_LOST_CHAR (faction faction, int propagation_type)
+// HASH_VALUE 79EBB3C80B4E756E
+FAME_LOST_CHAR (faction faction, int propagation_type, int points)
 {
-	(propagation_type = 0)
-		fame_lost_char [você perdeu fama com  $faction.da$   $faction$  ]
+	(propagation_type = 0 & points = 0)
+		fame_lost_char	[você perdeu fama com  $faction.da$   $faction$  ]
 
-	(propagation_type = 1)
-		fame_lost_char_ally [você perdeu fama com os aliados deles/delas  $faction.da$   $faction$  ]
+	(propagation_type = 0 & points > 0)
+		fame_lost_char_points	[você perdeu $points$ de fama com $faction.da$ $faction$]
 
-	(propagation_type = 2)
-		fame_lost_char_enemy [você perdeu fama com os inimigos deles/delas  $faction.da$   $faction$  ]
+	(propagation_type = 1 & points = 0)
+		fame_lost_char_ally	[você perdeu fama com os aliados deles/delas  $faction.da$   $faction$  ]
+
+	(propagation_type = 1 & points > 0)
+		fame_lost_char_ally_points	[você perdeu $points$ de fama com os aliados deles/delas $faction.da$ $faction$]
+
+	(propagation_type = 2 & points = 0)
+		fame_lost_char_enemy	[você perdeu fama com os inimigos deles/delas  $faction.da$   $faction$  ]
+
+	(propagation_type = 2 & points > 0)
+		fame_lost_char_enemy_points	[você perdeu $points$ de fama com os inimigos deles/delas $faction.da$ $faction$]
 
 }
 

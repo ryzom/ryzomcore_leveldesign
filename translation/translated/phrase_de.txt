@@ -27469,17 +27469,26 @@ FAME_CULT_NOT_GOOD_FOR_GUILD ()
 
 }
 
-// HASH_VALUE ECD981627BEB3DEC
+// HASH_VALUE AAD9FB9BBF0A9929
 FAME_GAIN_CHAR (faction faction, int propagation_type, int points)
 {
-	(propagation_type = 0)
-		fame_gain_char	[Du gewinnst $points$ Ruhm bei der Fraktion "$faction$".]
+	(propagation_type = 0 & points = 0)
+		fame_gain_char	[Du gewinnst Ruhm bei der Fraktion "$faction$".]
 
-	(propagation_type = 1)
-		fame_gain_char_ally	[Du gewinnst $points$ Ruhm bei der alliierten Fraktion "$faction$".]
+	(propagation_type = 0 & points > 0)
+		fame_gain_char_points	[Du gewinnst $points$ Ruhm bei der Fraktion "$faction$".]
 
-	(propagation_type = 2)
-		fame_gain_char_enemy	[Du gewinnst $points$ Ruhm bei der verfeindeten Fraktion "$faction$".]
+	(propagation_type = 1 & points = 0)
+		fame_gain_char_ally	[Du gewinnst Ruhm bei der alliierten Fraktion "$faction$".]
+
+	(propagation_type = 1 & points > 0)
+		fame_gain_char_ally_points	[Du gewinnst $points$ Ruhm bei der alliierten Fraktion "$faction$".]
+
+	(propagation_type = 2 & points = 0)
+		fame_gain_char_enemy	[Du gewinnst Ruhm bei der verfeindeten Fraktion "$faction$".]
+
+	(propagation_type = 2 & points > 0)
+		fame_gain_char_enemy_points	[Du gewinnst $points$ Ruhm bei der verfeindeten Fraktion "$faction$".]
 
 }
 
@@ -27497,17 +27506,26 @@ FAME_GAIN_GUILD (faction faction, int propagation_type)
 
 }
 
-// HASH_VALUE 32BBF57BC1CDB105
+// HASH_VALUE 79EBB3C80B4E756E
 FAME_LOST_CHAR (faction faction, int propagation_type, int points)
 {
-	(propagation_type = 0)
-		fame_lost_char	[Du hast $points$ Ruhm bei der Fraktion "$faction$" verloren.]
+	(propagation_type = 0 & points = 0)
+		fame_lost_char	[Du hast Ruhm bei der Fraktion "$faction$" verloren.]
 
-	(propagation_type = 1)
-		fame_lost_char_ally	[Du hast $points$ Ruhm bei der alliierten Fraktion "$faction$" verloren.]
+	(propagation_type = 0 & points > 0)
+		fame_lost_char_points	[Du hast $points$ Ruhm bei der Fraktion "$faction$" verloren.]
 
-	(propagation_type = 2)
-		fame_lost_char_enemy	[Du hast $points$ Ruhm bei der verfeindeten Fraktion "$faction$" verloren.]
+	(propagation_type = 1 & points = 0)
+		fame_lost_char_ally	[Du hast Ruhm bei der alliierten Fraktion "$faction$" verloren.]
+
+	(propagation_type = 1 & points > 0)
+		fame_lost_char_ally_points	[Du hast $points$ Ruhm bei der alliierten Fraktion "$faction$" verloren.]
+
+	(propagation_type = 2 & points = 0)
+		fame_lost_char_enemy	[Du hast Ruhm bei der verfeindeten Fraktion "$faction$" verloren.]
+
+	(propagation_type = 2 & points > 0)
+		fame_lost_char_enemy_points	[Du hast $points$ Ruhm bei der verfeindeten Fraktion "$faction$" verloren.]
 
 }
 
