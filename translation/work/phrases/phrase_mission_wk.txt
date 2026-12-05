@@ -35,6 +35,11 @@ MISSION_MAX_GROUP_REACHED ()
 	[&CHK&You have already picked the maximum number of group missions]
 }
 
+MISSION_TARGET_DEAD ()
+{
+	[&CHK&This target is dead: find a living one for your mission.]
+}
+
 EGS_MISSION_SUCCESS ()
 {
 	[&TSK&You have completed a mission]

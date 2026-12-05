@@ -41830,6 +41830,13 @@ MISSION_QUEUE_WAIT (int nbWaiters, int onlineWaiters, int days, int hours, int m
 
 }
 
+// HASH_VALUE 68A17E6ED4273F87
+MISSION_TARGET_DEAD ()
+{
+			[&CHK&Cette cible est morte : trouvez-en une vivante pour votre mission.]
+
+}
+
 // HASH_VALUE 8143F7810ADEBA1C
 MISSION_TRYKER_01_GF_P_LDCC_INTRO (bot givervar, item mp_horny_shell)
 {
