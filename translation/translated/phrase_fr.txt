@@ -27637,6 +27637,76 @@ EXCHANGE_BUSY (player p)
 
 }
 
+// HASH_VALUE D2326C51FB492A21
+EXCHANGE_CANCELED_ACTION (player p)
+{
+			[&SYS&$p$ commence une autre action : votre échange est annulé.]
+
+}
+
+// HASH_VALUE C4C4A217BECE78D9
+EXCHANGE_CANCELED_DIED (player p)
+{
+			[&SYS&Mort de $p$ : votre échange est annulé.]
+
+}
+
+// HASH_VALUE 1F68112DFBB4FCF8
+EXCHANGE_CANCELED_ITEM_GONE (player p)
+{
+			[&SYS&Un objet de votre échange avec $p$ a disparu : l'échange est annulé.]
+
+}
+
+// HASH_VALUE 33CAB68054D61854
+EXCHANGE_CANCELED_LEFT (player p)
+{
+			[&SYS&$p$ a quitté le jeu : votre échange est annulé.]
+
+}
+
+// HASH_VALUE F0E6DA74CD2F814B
+EXCHANGE_CANCELED_MOVED (player p)
+{
+			[&SYS&$p$ s'éloigne : votre échange est annulé.]
+
+}
+
+// HASH_VALUE FADB337661536166
+EXCHANGE_CANCELED_TELEPORTED (player p)
+{
+			[&SYS&Téléportation de $p$ : votre échange est annulé.]
+
+}
+
+// HASH_VALUE E5E88EB7185AEC38
+EXCHANGE_CANCELED_YOU_ACTION (player p)
+{
+			[&SYS&Vous commencez une autre action : votre échange avec $p$ est annulé.]
+
+}
+
+// HASH_VALUE A336E2724322E9FB
+EXCHANGE_CANCELED_YOU_DIED (player p)
+{
+			[&SYS&Votre mort annule votre échange avec $p$.]
+
+}
+
+// HASH_VALUE 5B40029D11E3925E
+EXCHANGE_CANCELED_YOU_MOVED (player p)
+{
+			[&SYS&Vous quittez l'endroit où l'échange a commencé : votre échange avec $p$ est annulé.]
+
+}
+
+// HASH_VALUE 17F978D02DDAFAF6
+EXCHANGE_CANCELED_YOU_TELEPORTED (player p)
+{
+			[&SYS&Votre téléportation annule votre échange avec $p$.]
+
+}
+
 // HASH_VALUE 4A23C88E0606161B
 EXCHANGE_DECLINE (player p)
 {

@@ -25961,6 +25961,76 @@ EXCHANGE_BUSY (player p)
 
 }
 
+// HASH_VALUE D2326C51FB492A21
+EXCHANGE_CANCELED_ACTION (player p)
+{
+			[&SYS&$p$ começou outra ação: a troca foi cancelada.]
+
+}
+
+// HASH_VALUE C4C4A217BECE78D9
+EXCHANGE_CANCELED_DIED (player p)
+{
+			[&SYS&$p$ morreu: a troca foi cancelada.]
+
+}
+
+// HASH_VALUE 1F68112DFBB4FCF8
+EXCHANGE_CANCELED_ITEM_GONE (player p)
+{
+			[&SYS&Um item da troca com $p$ não existe mais: a troca foi cancelada.]
+
+}
+
+// HASH_VALUE 33CAB68054D61854
+EXCHANGE_CANCELED_LEFT (player p)
+{
+			[&SYS&$p$ saiu do jogo: a troca foi cancelada.]
+
+}
+
+// HASH_VALUE F0E6DA74CD2F814B
+EXCHANGE_CANCELED_MOVED (player p)
+{
+			[&SYS&$p$ se afastou: a troca foi cancelada.]
+
+}
+
+// HASH_VALUE FADB337661536166
+EXCHANGE_CANCELED_TELEPORTED (player p)
+{
+			[&SYS&$p$ se teletransportou: a troca foi cancelada.]
+
+}
+
+// HASH_VALUE E5E88EB7185AEC38
+EXCHANGE_CANCELED_YOU_ACTION (player p)
+{
+			[&SYS&Você começou outra ação: a troca com $p$ foi cancelada.]
+
+}
+
+// HASH_VALUE A336E2724322E9FB
+EXCHANGE_CANCELED_YOU_DIED (player p)
+{
+			[&SYS&Você morreu: a troca com $p$ foi cancelada.]
+
+}
+
+// HASH_VALUE 5B40029D11E3925E
+EXCHANGE_CANCELED_YOU_MOVED (player p)
+{
+			[&SYS&Você se afastou do lugar onde a troca começou: a troca com $p$ foi cancelada.]
+
+}
+
+// HASH_VALUE 17F978D02DDAFAF6
+EXCHANGE_CANCELED_YOU_TELEPORTED (player p)
+{
+			[&SYS&Você se teletransportou: a troca com $p$ foi cancelada.]
+
+}
+
 // DIFF ADD
 // HASH_VALUE 4A23C88E0606161B
 EXCHANGE_DECLINE (player p)

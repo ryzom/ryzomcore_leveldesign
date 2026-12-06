@@ -46,6 +46,46 @@ EXCHANGE_END(player p)
 {
 	exchange_end	[&SYS&$p$ ended exchange.]
 }
+EXCHANGE_CANCELED_ACTION (player p)
+{
+	[&SYS&$p$ started another action: your exchange is canceled.]
+}
+EXCHANGE_CANCELED_DIED (player p)
+{
+	[&SYS&$p$ died: your exchange is canceled.]
+}
+EXCHANGE_CANCELED_ITEM_GONE (player p)
+{
+	[&SYS&An item of your exchange with $p$ is gone: the exchange is canceled.]
+}
+EXCHANGE_CANCELED_LEFT (player p)
+{
+	[&SYS&$p$ left the game: your exchange is canceled.]
+}
+EXCHANGE_CANCELED_MOVED (player p)
+{
+	[&SYS&$p$ moved away: your exchange is canceled.]
+}
+EXCHANGE_CANCELED_TELEPORTED (player p)
+{
+	[&SYS&$p$ was teleported: your exchange is canceled.]
+}
+EXCHANGE_CANCELED_YOU_ACTION (player p)
+{
+	[&SYS&You started another action: your exchange with $p$ is canceled.]
+}
+EXCHANGE_CANCELED_YOU_DIED (player p)
+{
+	[&SYS&You died: your exchange with $p$ is canceled.]
+}
+EXCHANGE_CANCELED_YOU_MOVED (player p)
+{
+	[&SYS&You moved away from where the exchange began: your exchange with $p$ is canceled.]
+}
+EXCHANGE_CANCELED_YOU_TELEPORTED (player p)
+{
+	[&SYS&You were teleported: your exchange with $p$ is canceled.]
+}
 EXCHANGE_ACCEPTED()
 {
 	exchange_accepted	[&ITM&Exchange accepted on both sides.]
