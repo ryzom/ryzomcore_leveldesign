@@ -52164,7 +52164,7 @@ TEAM_MAX_SIZE_REACHED ()
 // HASH_VALUE D285F8176D0A7591
 TEAM_NEW_LEADER (player former, player new)
 {
-		team_new_leader [&SYS&Your emparelham o lider, $former$ , deixou o time, $new$   o lider novo.]
+		team_new_leader [&SYS&$new$ agora é o líder do seu time.]
 }
 
 // DIFF ADD
@@ -52282,7 +52282,7 @@ TEAM_YOU_LEAVE_LEADER (player p)
 // HASH_VALUE 15B43846C285DF6B
 TEAM_YOU_NEW_LEADER (player p)
 {
-		team_you_new_leader [&SYS&Your emparelham o lider,  $p$   , deixou o time, você  o lider novo.]
+		team_you_new_leader [&SYS&Agora você é o líder do time.]
 
 }
 
