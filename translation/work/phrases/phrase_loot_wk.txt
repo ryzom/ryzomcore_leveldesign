@@ -37,6 +37,11 @@ CANT_QUARTER_WHEN_DEAD()
 	[&CHK&You cannot quarter while dead.]
 }
 
+CANT_LOOT_TEMP_INVENTORY_IN_USE()
+{
+	[&CHK&You can't loot while a window of items to take is open, such as a craft or mission reward window: take its items or drop them first.]
+}
+
 AUTO_LOOT_LEVEL_TOO_LOW()
 {
 	auto_loot_level_too_low	[&ITMF&For your mission, you need a material of higher quality.]

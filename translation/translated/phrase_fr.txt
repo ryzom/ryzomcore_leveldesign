@@ -2274,6 +2274,13 @@ CANT_LOCK_RM ()
 
 }
 
+// HASH_VALUE 52B1675E562365E5
+CANT_LOOT_TEMP_INVENTORY_IN_USE ()
+{
+			[&CHK&Vous ne pouvez pas piller tant qu'une fenêtre d'objets à prendre est ouverte, comme celle d'une création d'objet ou d'une récompense de mission : prenez ses objets ou jetez-les d'abord.]
+
+}
+
 // HASH_VALUE F038FF247B5204AA
 CANT_QUARTER_ENGAGED_IN_MELEE ()
 {

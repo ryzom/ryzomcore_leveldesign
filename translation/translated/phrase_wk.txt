@@ -2263,6 +2263,13 @@ CANT_LOCK_RM ()
 
 }
 
+// HASH_VALUE 52B1675E562365E5
+CANT_LOOT_TEMP_INVENTORY_IN_USE ()
+{
+			[&CHK&You can't loot while a window of items to take is open, such as a craft or mission reward window: take its items or drop them first.]
+
+}
+
 // HASH_VALUE F038FF247B5204AA
 CANT_QUARTER_ENGAGED_IN_MELEE ()
 {

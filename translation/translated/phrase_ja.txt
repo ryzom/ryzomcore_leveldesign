@@ -2193,6 +2193,13 @@ CANT_LOCK_RM ()
 
 }
 
+// HASH_VALUE 52B1675E562365E5
+CANT_LOOT_TEMP_INVENTORY_IN_USE ()
+{
+			[&CHK&受け取るアイテムのウィンドウ（製作、ミッション報酬など）が開いている間は戦利品を取れません。先にアイテムを受け取るか、捨ててください。]
+
+}
+
 // HASH_VALUE F038FF247B5204AA
 CANT_QUARTER_ENGAGED_IN_MELEE ()
 {
