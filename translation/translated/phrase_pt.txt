@@ -26054,6 +26054,13 @@ EXCHANGE_YOU_END (player p)
 
 }
 
+// HASH_VALUE 054969608389AD5B
+EXCHANGE_GIFT_ITEM_GONE (bot b)
+{
+			[&SYS&Um item do seu presente para $b$ não existe mais: o presente foi cancelado.]
+
+}
+
 // HASH_VALUE A1B73CC5BD3947D6
 EXCHANGE_GIFT_NOT_NEEDED (bot b)
 {
@@ -32402,6 +32409,13 @@ ITEM_IS_RECHARGED (item it, int current, int max )
 }
 
 // DIFF ADD
+// HASH_VALUE 306DF0D617A2BF7D
+ITEM_LOCK_IN_EXCHANGE ()
+{
+			[&CHK&Este item está oferecido na sua troca: você poderá bloqueá-lo ou desbloqueá-lo quando a troca terminar.]
+
+}
+
 // HASH_VALUE D38EF81A22342BDD
 ITEM_NOT_AVAILABLE ()
 {

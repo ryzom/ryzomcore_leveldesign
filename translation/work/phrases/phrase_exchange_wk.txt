@@ -90,6 +90,14 @@ EXCHANGE_CANCELED_YOU_TELEPORTED (player p)
 {
 	[&SYS&You were teleported: your exchange with $p$ is canceled.]
 }
+EXCHANGE_GIFT_ITEM_GONE (bot b)
+{
+	[&SYS&An item of your gift to $b$ is gone: the gift is canceled.]
+}
+ITEM_LOCK_IN_EXCHANGE ()
+{
+	[&CHK&This item is offered in your exchange: you can lock or unlock it once the exchange has ended.]
+}
 EXCHANGE_ACCEPTED()
 {
 	exchange_accepted	[&ITM&Exchange accepted on both sides.]
