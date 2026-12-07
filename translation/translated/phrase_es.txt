@@ -26836,6 +26836,13 @@ EXCHANGE_END (player p)
 
 }
 
+// HASH_VALUE C870A1EE0EC63599
+EXCHANGE_YOU_END (player p)
+{
+			[&SYS&Has terminado el intercambio con $p$.]
+
+}
+
 // HASH_VALUE A1B73CC5BD3947D6
 EXCHANGE_GIFT_NOT_NEEDED (bot b)
 {

@@ -46,6 +46,10 @@ EXCHANGE_END(player p)
 {
 	exchange_end	[&SYS&$p$ ended exchange.]
 }
+EXCHANGE_YOU_END (player p)
+{
+	[&SYS&You ended your exchange with $p$.]
+}
 EXCHANGE_CANCELED_ACTION (player p)
 {
 	[&SYS&$p$ started another action: your exchange is canceled.]
