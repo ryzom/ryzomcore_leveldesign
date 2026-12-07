@@ -40,7 +40,11 @@ CANT_CRAFT_NOT_ENOUGHT_FOCUS()
 }
 CANT_CRAFT_TEMP_INVENTORY_IN_USE()
 {
-	[&CHK&You can't craft while a window of items to take is open, such as a loot, quartering or forage window: take its items or close it first.]
+	[&CHK&You can't craft while a window of items to take is open, such as a loot, quartering or forage window: take its items or drop them first.]
+}
+CANT_CRAFT_SYSTEM_DISABLED()
+{
+	[&CHK&Crafting is currently disabled.]
 }
 FABER_CANCEL()
 {

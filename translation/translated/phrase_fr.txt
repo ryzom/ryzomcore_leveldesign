@@ -2222,10 +2222,17 @@ CANT_CRAFT_NOT_ENOUGHT_FOCUS ()
 
 }
 
-// HASH_VALUE 133B60CEFAD225A6
+// HASH_VALUE ADB9E584E9B9EF68
+CANT_CRAFT_SYSTEM_DISABLED ()
+{
+			[&CHK&La création d'objets est actuellement désactivée.]
+
+}
+
+// HASH_VALUE 657047C239CF5EC5
 CANT_CRAFT_TEMP_INVENTORY_IN_USE ()
 {
-			[&CHK&Vous ne pouvez pas créer d'objet tant qu'une fenêtre d'objets à prendre est ouverte, comme celle d'un pillage, d'un dépeçage ou d'une extraction : prenez ses objets ou fermez-la d'abord.]
+			[&CHK&Vous ne pouvez pas créer d'objet tant qu'une fenêtre d'objets à prendre est ouverte, comme celle d'un pillage, d'un dépeçage ou d'une extraction : prenez ses objets ou jetez-les d'abord.]
 
 }
 
@@ -2264,6 +2271,27 @@ CANT_FOUND_RM ()
 CANT_LOCK_RM ()
 {
 		cant_lock_rm	[&CHK&Impossible de stocker toutes les matières premières que vous avez choisies pour la création ! Certaines doivent déjà être stockées pour une autre utilisation. Création avortée !]
+
+}
+
+// HASH_VALUE F038FF247B5204AA
+CANT_QUARTER_ENGAGED_IN_MELEE ()
+{
+			[&CHK&Vous ne pouvez pas dépecer pendant un combat de mêlée.]
+
+}
+
+// HASH_VALUE B0A81B18AB781D99
+CANT_QUARTER_ENGAGED_IN_RANGE ()
+{
+			[&CHK&Vous ne pouvez pas dépecer pendant un combat à distance.]
+
+}
+
+// HASH_VALUE 2428A18FC6AA376D
+CANT_QUARTER_WHEN_DEAD ()
+{
+			[&CHK&Impossible de dépecer après votre mort.]
 
 }
 

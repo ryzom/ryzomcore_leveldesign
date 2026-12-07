@@ -2214,10 +2214,17 @@ CANT_CRAFT_NOT_ENOUGHT_FOCUS ()
 
 }
 
-// HASH_VALUE 133B60CEFAD225A6
+// HASH_VALUE ADB9E584E9B9EF68
+CANT_CRAFT_SYSTEM_DISABLED ()
+{
+			[&CHK&Crafting is currently disabled.]
+
+}
+
+// HASH_VALUE 657047C239CF5EC5
 CANT_CRAFT_TEMP_INVENTORY_IN_USE ()
 {
-			[&CHK&You can't craft while a window of items to take is open, such as a loot, quartering or forage window: take its items or close it first.]
+			[&CHK&You can't craft while a window of items to take is open, such as a loot, quartering or forage window: take its items or drop them first.]
 
 }
 
@@ -2253,6 +2260,27 @@ CANT_FOUND_RM ()
 CANT_LOCK_RM ()
 {
 		cant_lock_rm	[&CHK&Can't reserve all raw material you chose for crafting! Some of this is certainly already reserved for other usage or are inaccessible. Crafting action aborted!]
+
+}
+
+// HASH_VALUE F038FF247B5204AA
+CANT_QUARTER_ENGAGED_IN_MELEE ()
+{
+			[&CHK&You cannot quarter while engaged in melee combat.]
+
+}
+
+// HASH_VALUE B0A81B18AB781D99
+CANT_QUARTER_ENGAGED_IN_RANGE ()
+{
+			[&CHK&You cannot quarter while engaged in ranged combat.]
+
+}
+
+// HASH_VALUE 2428A18FC6AA376D
+CANT_QUARTER_WHEN_DEAD ()
+{
+			[&CHK&You cannot quarter while dead.]
 
 }
 

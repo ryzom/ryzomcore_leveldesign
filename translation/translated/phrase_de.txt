@@ -2221,10 +2221,17 @@ CANT_CRAFT_NOT_ENOUGHT_FOCUS ()
 
 }
 
-// HASH_VALUE 133B60CEFAD225A6
+// HASH_VALUE ADB9E584E9B9EF68
+CANT_CRAFT_SYSTEM_DISABLED ()
+{
+			[&CHK&Die Herstellung ist derzeit deaktiviert.]
+
+}
+
+// HASH_VALUE 657047C239CF5EC5
 CANT_CRAFT_TEMP_INVENTORY_IN_USE ()
 {
-			[&CHK&Du kannst nichts herstellen, solange ein Fenster mit Gegenständen zum Nehmen offen ist, etwa nach dem Plündern, Ausweiden oder der Rohstoffgewinnung: nimm zuerst die Gegenstände oder schließe das Fenster.]
+			[&CHK&Du kannst nichts herstellen, solange ein Fenster mit Gegenständen zum Nehmen offen ist, etwa nach dem Plündern, Ausweiden oder der Rohstoffgewinnung: nimm zuerst die Gegenstände oder lass sie liegen.]
 
 }
 
@@ -2260,6 +2267,27 @@ CANT_FOUND_RM ()
 CANT_LOCK_RM ()
 {
 		cant_lock_rm	[&CHK&Es können nicht alle ausgewählten Rohstoffe für die Herstellung genutzt werden. Einige scheinen bereits anderweitig in Gebrauch zu sein. Herstellung abgebrochen!]
+
+}
+
+// HASH_VALUE F038FF247B5204AA
+CANT_QUARTER_ENGAGED_IN_MELEE ()
+{
+			[&CHK&Du kannst nicht ausnehmen, während du in einen Nahkampf verwickelt bist.]
+
+}
+
+// HASH_VALUE B0A81B18AB781D99
+CANT_QUARTER_ENGAGED_IN_RANGE ()
+{
+			[&CHK&Du kannst nicht ausnehmen, während du in einen Fernkampf verwickelt bist.]
+
+}
+
+// HASH_VALUE 2428A18FC6AA376D
+CANT_QUARTER_WHEN_DEAD ()
+{
+			[&CHK&Du kannst nicht ausnehmen, solange du tot bist.]
 
 }
 

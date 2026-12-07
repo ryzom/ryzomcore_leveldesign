@@ -1717,10 +1717,17 @@ CANT_CRAFT_NOT_ENOUGHT_FOCUS ()
 
 }
 
-// HASH_VALUE 133B60CEFAD225A6
+// HASH_VALUE ADB9E584E9B9EF68
+CANT_CRAFT_SYSTEM_DISABLED ()
+{
+			[&CHK&O fabrico de objetos está desativado neste momento.]
+
+}
+
+// HASH_VALUE 657047C239CF5EC5
 CANT_CRAFT_TEMP_INVENTORY_IN_USE ()
 {
-			[&CHK&Não pode fabricar enquanto uma janela de objetos para recolher estiver aberta, como a de um saque, de um esquartejamento ou de uma extração: recolha os seus objetos ou feche-a primeiro.]
+			[&CHK&Não pode fabricar enquanto uma janela de objetos para recolher estiver aberta, como a de um saque, de um esquartejamento ou de uma extração: recolha os seus objetos ou largue-os primeiro.]
 
 }
 
@@ -1761,6 +1768,27 @@ CANT_FOUND_RM ()
 CANT_LOCK_RM ()
 {
 		cant_lock_rm	[&CHK&Não pode reservar todo o material que você escolheu ! Alguma ja se encontra certamente reservedo para outro uso ou é inacessível. Crafting abortado!]
+
+}
+
+// HASH_VALUE F038FF247B5204AA
+CANT_QUARTER_ENGAGED_IN_MELEE ()
+{
+			[&CHK&Não pode esquartejar enquanto estiver em combate corpo a corpo.]
+
+}
+
+// HASH_VALUE B0A81B18AB781D99
+CANT_QUARTER_ENGAGED_IN_RANGE ()
+{
+			[&CHK&Não pode esquartejar enquanto estiver em combate à distância.]
+
+}
+
+// HASH_VALUE 2428A18FC6AA376D
+CANT_QUARTER_WHEN_DEAD ()
+{
+			[&CHK&Não pode esquartejar depois de morrer.]
 
 }
 

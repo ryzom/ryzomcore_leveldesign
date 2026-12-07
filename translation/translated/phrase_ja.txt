@@ -2144,10 +2144,17 @@ CANT_CRAFT_NOT_ENOUGHT_FOCUS ()
 
 }
 
-// HASH_VALUE 133B60CEFAD225A6
+// HASH_VALUE ADB9E584E9B9EF68
+CANT_CRAFT_SYSTEM_DISABLED ()
+{
+			[&CHK&製作は現在無効になっています。]
+
+}
+
+// HASH_VALUE 657047C239CF5EC5
 CANT_CRAFT_TEMP_INVENTORY_IN_USE ()
 {
-			[&CHK&受け取るアイテムのウィンドウ（戦利品、解体、採掘など）が開いている間は製作できません。先にアイテムを受け取るか、ウィンドウを閉じてください。]
+			[&CHK&受け取るアイテムのウィンドウ（戦利品、解体、採掘など）が開いている間は製作できません。先にアイテムを受け取るか、捨ててください。]
 
 }
 
@@ -2183,6 +2190,27 @@ CANT_FOUND_RM ()
 CANT_LOCK_RM ()
 {
 		cant_lock_rm	[&CHK&製作用に選択した素材をすべて確保できません。一部はすでに別の用途に確保されています。製作アクションを中止しました。]
+
+}
+
+// HASH_VALUE F038FF247B5204AA
+CANT_QUARTER_ENGAGED_IN_MELEE ()
+{
+			[&CHK&近接戦闘中は解体できません。]
+
+}
+
+// HASH_VALUE B0A81B18AB781D99
+CANT_QUARTER_ENGAGED_IN_RANGE ()
+{
+			[&CHK&遠隔戦闘中は解体できません。]
+
+}
+
+// HASH_VALUE 2428A18FC6AA376D
+CANT_QUARTER_WHEN_DEAD ()
+{
+			[&CHK&死亡中は解体できません。]
 
 }
 

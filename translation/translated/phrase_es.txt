@@ -2207,10 +2207,17 @@ CANT_CRAFT_NOT_ENOUGHT_FOCUS ()
 
 }
 
-// HASH_VALUE 133B60CEFAD225A6
+// HASH_VALUE ADB9E584E9B9EF68
+CANT_CRAFT_SYSTEM_DISABLED ()
+{
+			[&CHK&La fabricación está desactivada en este momento.]
+
+}
+
+// HASH_VALUE 657047C239CF5EC5
 CANT_CRAFT_TEMP_INVENTORY_IN_USE ()
 {
-			[&CHK&No puedes fabricar mientras esté abierta una ventana de objetos por recoger, como la de un saqueo, un descuartizamiento o una búsqueda: recoge sus objetos o ciérrala primero.]
+			[&CHK&No puedes fabricar mientras esté abierta una ventana de objetos por recoger, como la de un saqueo, un descuartizamiento o una búsqueda: recoge sus objetos o suéltalos primero.]
 
 }
 
@@ -2249,6 +2256,27 @@ CANT_FOUND_RM ()
 CANT_LOCK_RM ()
 {
 		cant_lock_rm	[&CHK&¡No puedes reservar todas las materias primas que has elegido para la fabricación! Algunas ya están reservadas para otro uso. ¡Acción de fabricación abortada!]
+
+}
+
+// HASH_VALUE F038FF247B5204AA
+CANT_QUARTER_ENGAGED_IN_MELEE ()
+{
+			[&CHK&No puedes descuartizar mientras estás en un combate cuerpo a cuerpo.]
+
+}
+
+// HASH_VALUE B0A81B18AB781D99
+CANT_QUARTER_ENGAGED_IN_RANGE ()
+{
+			[&CHK&No puedes descuartizar mientras estás en un combate a distancia.]
+
+}
+
+// HASH_VALUE 2428A18FC6AA376D
+CANT_QUARTER_WHEN_DEAD ()
+{
+			[&CHK&No puedes descuartizar después de morir.]
 
 }
 

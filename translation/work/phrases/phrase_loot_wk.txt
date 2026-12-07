@@ -22,6 +22,21 @@ YOU_NOT_HAVE_QUARTER_RIGHT()
 	you_not_have_quarter_right [&CHK&Vous n'avez pas le droit de dépecer ce corps pour le moment. ]
 }
 
+CANT_QUARTER_ENGAGED_IN_MELEE()
+{
+	[&CHK&You cannot quarter while engaged in melee combat.]
+}
+
+CANT_QUARTER_ENGAGED_IN_RANGE()
+{
+	[&CHK&You cannot quarter while engaged in ranged combat.]
+}
+
+CANT_QUARTER_WHEN_DEAD()
+{
+	[&CHK&You cannot quarter while dead.]
+}
+
 AUTO_LOOT_LEVEL_TOO_LOW()
 {
 	auto_loot_level_too_low	[&ITMF&For your mission, you need a material of higher quality.]
