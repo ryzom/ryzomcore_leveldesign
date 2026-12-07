@@ -2222,6 +2222,13 @@ CANT_CRAFT_NOT_ENOUGHT_FOCUS ()
 
 }
 
+// HASH_VALUE 133B60CEFAD225A6
+CANT_CRAFT_TEMP_INVENTORY_IN_USE ()
+{
+			[&CHK&Vous ne pouvez pas créer d'objet tant qu'une fenêtre d'objets à prendre est ouverte, comme celle d'un pillage, d'un dépeçage ou d'une extraction : prenez ses objets ou fermez-la d'abord.]
+
+}
+
 // HASH_VALUE E0F326FC9C8370FA
 CANT_CRAFT_WHEN_DEAD ()
 {

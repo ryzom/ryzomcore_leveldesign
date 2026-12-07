@@ -38,6 +38,10 @@ CANT_CRAFT_NOT_ENOUGHT_FOCUS()
 {
 	[&CHK& Can't craft this item now because you don't have enought focus energy!]
 }
+CANT_CRAFT_TEMP_INVENTORY_IN_USE()
+{
+	[&CHK&You can't craft while a window of items to take is open, such as a loot, quartering or forage window: take its items or close it first.]
+}
 FABER_CANCEL()
 {
 	faber_cancel		[&ITMF&Your crafting action has been interrupted!]
