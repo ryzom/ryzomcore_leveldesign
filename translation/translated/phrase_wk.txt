@@ -26804,6 +26804,13 @@ EXCHANGE_END (player p)
 
 }
 
+// HASH_VALUE 054969608389AD5B
+EXCHANGE_GIFT_ITEM_GONE (bot b)
+{
+			[&SYS&An item of your gift to $b$ is gone: the gift is canceled.]
+
+}
+
 // HASH_VALUE A1B73CC5BD3947D6
 EXCHANGE_GIFT_NOT_NEEDED (bot b)
 {
@@ -33766,6 +33773,13 @@ ITEM_IS_NOW_ENCHANTED (item i)
 ITEM_IS_RECHARGED (item it, int current, int max )
 {
 		item_is_recharged	[&ITM&Item $it$ is now recharged. Sap load is $current$ of $max$.]
+
+}
+
+// HASH_VALUE 306DF0D617A2BF7D
+ITEM_LOCK_IN_EXCHANGE ()
+{
+			[&CHK&This item is offered in your exchange: you can lock or unlock it once the exchange has ended.]
 
 }
 

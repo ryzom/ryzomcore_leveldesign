@@ -27114,6 +27114,13 @@ EXCHANGE_END (player p)
 
 }
 
+// HASH_VALUE 054969608389AD5B
+EXCHANGE_GIFT_ITEM_GONE (bot b)
+{
+			[&SYS&Ein Gegenstand deines Geschenks an $b$ ist nicht mehr da: Das Geschenk ist abgebrochen.]
+
+}
+
 // HASH_VALUE A1B73CC5BD3947D6
 EXCHANGE_GIFT_NOT_NEEDED (bot b)
 {
@@ -34268,6 +34275,13 @@ ITEM_IS_NOW_ENCHANTED (item i)
 ITEM_IS_RECHARGED (item it, int current, int max )
 {
 		item_is_recharged	[&ITM& Dein/e $it$ ist nun mit $current$ von möglichen $max$ aufgeladen.]
+
+}
+
+// HASH_VALUE 306DF0D617A2BF7D
+ITEM_LOCK_IN_EXCHANGE ()
+{
+			[&CHK&Dieser Gegenstand ist in deinem Tausch angeboten: Du kannst ihn sperren oder entsperren, sobald der Tausch beendet ist.]
 
 }
 

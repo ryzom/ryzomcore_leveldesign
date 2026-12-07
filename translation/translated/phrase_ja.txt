@@ -23087,6 +23087,13 @@ EXCHANGE_END (player p)
 
 }
 
+// HASH_VALUE 054969608389AD5B
+EXCHANGE_GIFT_ITEM_GONE (bot b)
+{
+			[&SYS&$b$への贈り物のアイテムがなくなったため、贈り物はキャンセルされました。]
+
+}
+
 // HASH_VALUE A1B73CC5BD3947D6
 EXCHANGE_GIFT_NOT_NEEDED (bot b)
 {
@@ -29797,6 +29804,13 @@ ITEM_IS_NOW_ENCHANTED (item i)
 ITEM_IS_RECHARGED (item it, int current, int max )
 {
 		item_is_recharged	[&ITM&$it$に樹液を補充しました。樹液容量は現在$current$/$max$です。]
+
+}
+
+// HASH_VALUE 306DF0D617A2BF7D
+ITEM_LOCK_IN_EXCHANGE ()
+{
+			[&CHK&このアイテムは交換に出されています。交換が終わってからロックまたはロック解除できます。]
 
 }
 
