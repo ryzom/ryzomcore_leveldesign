@@ -400,3 +400,20 @@ COMBAT_NOT_A_WEAPON()
 	combat_not_a_weapon	[&CHKCB&You cannot fight with this item in your hand.]
 }
 
+
+// a creature gives up the chase of a player (NotifyAggroLost of the AI service)
+CHASE_GIVEN_UP_TOO_FAR (entity e)
+{
+	[&SYS&$e$ gives up the chase: you are too far away.]
+}
+
+CHASE_GIVEN_UP_OUT_OF_AREA (entity e)
+{
+	[&SYS&$e$ gives up the chase: you have left its territory.]
+}
+
+CHASE_GIVEN_UP_IN_WATER (entity e)
+{
+	[&SYS&$e$ gives up the chase: you are in the water.]
+}
+

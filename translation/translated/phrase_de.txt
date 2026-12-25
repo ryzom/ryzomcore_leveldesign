@@ -2644,6 +2644,27 @@ CHIANG_4 ()
 
 }
 
+// HASH_VALUE D48CCE8297B3D11B
+CHASE_GIVEN_UP_IN_WATER (entity e)
+{
+			[&SYS&$e.da$ $e.namedda$ gibt die Verfolgung auf: Du bist im Wasser.]
+
+}
+
+// HASH_VALUE C44E2B950A75B1D1
+CHASE_GIVEN_UP_OUT_OF_AREA (entity e)
+{
+			[&SYS&$e.da$ $e.namedda$ gibt die Verfolgung auf: Du hast das verteidigte Gebiet verlassen.]
+
+}
+
+// HASH_VALUE 684CC63569F3FDC4
+CHASE_GIVEN_UP_TOO_FAR (entity e)
+{
+			[&SYS&$e.da$ $e.namedda$ gibt die Verfolgung auf: Du bist zu weit entfernt.]
+
+}
+
 // HASH_VALUE 2CEA49D63B5696E2
 CHIANG_WELCOME ()
 {
