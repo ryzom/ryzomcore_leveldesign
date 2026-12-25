@@ -112,6 +112,8 @@ ShapeLookupDirectories += [ EcosystemPath + "/shape_optimized" ]
 ShapeLookupDirectories += [ EcosystemPath + "/shape_with_coarse_mesh" ]
 ShapeLookupDirectories += [ ContinentPath + "/shape_optimized" ]
 ShapeLookupDirectories += [ ContinentPath + "/shape_with_coarse_mesh" ]
+ShapeLookupDirectories += [ "ecosystems/primes_racines/shape_optimized" ] # additional, the plants of the flora test room
+ShapeLookupDirectories += [ "ecosystems/primes_racines/shape_with_coarse_mesh" ] # additional
 #ShapeLookupDirectories += [ ContinentName + "/zone_light/water_shapes_lighted" ] huh?
 
 # Map lookup directories used by shape
@@ -124,6 +126,8 @@ MapLookupDirectories += [ EcosystemPath + "/map_export" ]
 MapLookupDirectories += [ EcosystemPath + "/map_uncompressed" ]
 MapLookupDirectories += [ ContinentPath + "/map_export" ]
 MapLookupDirectories += [ ContinentPath + "/map_uncompressed" ]
+MapLookupDirectories += [ "ecosystems/primes_racines/map_export" ] # additional
+MapLookupDirectories += [ "ecosystems/primes_racines/map_uncompressed" ] # additional
 
 # PacsPrim lookup directories used by ai_wmap
 PacsPrimLookupDirectories = [ ]
