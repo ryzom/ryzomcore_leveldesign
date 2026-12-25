@@ -43266,37 +43266,202 @@ MISSION_ZORAI_SHOOTING_RANGE_A_VISIT (place place)
 // HASH_VALUE A60C7FB81BCB0B19
 MIS_BUY_1 (item i1, int q1, int ql1)
 {
+	(q1 = 1)
 		mis_buy_1	[Kaufe $q1$ $i1$ mit einer Mindestqualität von $ql1$.]
+
+		mis_buy_1_p	[Kaufe $q1$ $i1.p$ mit einer Mindestqualität von $ql1$.]
 
 }
 
 // HASH_VALUE 0552543A0737769E
 MIS_BUY_2 (item i1, int q1, int ql1, item i2, int q2, int ql2)
 {
+	(q1 = 1 & q2 = 1)
 		mis_buy_2	[Kaufe :\n
 			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $q2$ $i2$ mit einer Mindestqualität von $ql2$]
+
+	(q1 = 1 & q2 > 1)
+		mis_buy_2_sp	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$]
+
+	(q1 > 1 & q2 = 1)
+		mis_buy_2_ps	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$]
+
+		mis_buy_2_pp	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$]
 
 }
 
 // HASH_VALUE 5C29E9BD1F370B62
 MIS_BUY_3 (item i1, int q1, int ql1, item i2, int q2, int ql2, item i3, int q3, int ql3)
 {
+	(q1 = 1 & q2 = 1 & q3 = 1)
 		mis_buy_3	[Kaufe :\n
 			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
 			- $q3$ $i3$ mit einer Mindestqualität von $ql3$]
+
+	(q1 = 1 & q2 = 1 & q3 > 1)
+		mis_buy_3_ssp	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$]
+
+	(q1 = 1 & q2 > 1 & q3 = 1)
+		mis_buy_3_sps	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$]
+
+	(q1 = 1 & q2 > 1 & q3 > 1)
+		mis_buy_3_spp	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$]
+
+	(q1 > 1 & q2 = 1 & q3 = 1)
+		mis_buy_3_pss	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$]
+
+	(q1 > 1 & q2 = 1 & q3 > 1)
+		mis_buy_3_psp	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$]
+
+	(q1 > 1 & q2 > 1 & q3 = 1)
+		mis_buy_3_pps	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$]
+
+		mis_buy_3_ppp	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$]
 
 }
 
 // HASH_VALUE 95D5DE44C0024FD8
 MIS_BUY_4 (item i1, int q1, int ql1, item i2, int q2, int ql2, item i3, int q3, int ql3, item i4, int q4, int ql4)
 {
+	(q1 = 1 & q2 = 1 & q3 = 1 & q4 = 1)
 		mis_buy_4	[Kaufe :\n
 			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
 			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
 			- $q4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(q1 = 1 & q2 = 1 & q3 = 1 & q4 > 1)
+		mis_buy_4_sssp	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(q1 = 1 & q2 = 1 & q3 > 1 & q4 = 1)
+		mis_buy_4_ssps	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(q1 = 1 & q2 = 1 & q3 > 1 & q4 > 1)
+		mis_buy_4_sspp	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(q1 = 1 & q2 > 1 & q3 = 1 & q4 = 1)
+		mis_buy_4_spss	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(q1 = 1 & q2 > 1 & q3 = 1 & q4 > 1)
+		mis_buy_4_spsp	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(q1 = 1 & q2 > 1 & q3 > 1 & q4 = 1)
+		mis_buy_4_spps	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(q1 = 1 & q2 > 1 & q3 > 1 & q4 > 1)
+		mis_buy_4_sppp	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(q1 > 1 & q2 = 1 & q3 = 1 & q4 = 1)
+		mis_buy_4_psss	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(q1 > 1 & q2 = 1 & q3 = 1 & q4 > 1)
+		mis_buy_4_pssp	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(q1 > 1 & q2 = 1 & q3 > 1 & q4 = 1)
+		mis_buy_4_psps	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(q1 > 1 & q2 = 1 & q3 > 1 & q4 > 1)
+		mis_buy_4_pspp	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(q1 > 1 & q2 > 1 & q3 = 1 & q4 = 1)
+		mis_buy_4_ppss	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(q1 > 1 & q2 > 1 & q3 = 1 & q4 > 1)
+		mis_buy_4_ppsp	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(q1 > 1 & q2 > 1 & q3 > 1 & q4 = 1)
+		mis_buy_4_ppps	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+		mis_buy_4_pppp	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$]
 
 }
 
@@ -43343,16 +43508,37 @@ MIS_BUY_7 (item i1, int q1, int ql1, item i2, int q2, int ql2, item i3, int q3, 
 // HASH_VALUE 004FD44FC8CA471E
 MIS_BUY_NPC_1 (item i1, int q1, int ql1, bot b)
 {
+	(q1 = 1)
 		mis_buy_npc_1	[Kaufe $q1$ $i1$ mit einer Mindestqualität von $ql1$ von $b$]
+
+		mis_buy_npc_1_p	[Kaufe $q1$ $i1.p$ mit einer Mindestqualität von $ql1$ von $b$]
 
 }
 
 // HASH_VALUE 41AA6425433532B7
 MIS_BUY_NPC_2 (item i1, int q1, int ql1, item i2, int q2, int ql2, bot b)
 {
+	(q1 = 1 & q2 = 1)
 		mis_buy_npc_2	[Kaufe :\n
 			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			von $b$]
+
+	(q1 = 1 & q2 > 1)
+		mis_buy_npc_2_sp	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			von $b$]
+
+	(q1 > 1 & q2 = 1)
+		mis_buy_npc_2_ps	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			von $b$]
+
+		mis_buy_npc_2_pp	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
 			von $b$]
 
 }
@@ -43360,10 +43546,59 @@ MIS_BUY_NPC_2 (item i1, int q1, int ql1, item i2, int q2, int ql2, bot b)
 // HASH_VALUE E99759BDBF25367C
 MIS_BUY_NPC_3 (item i1, int q1, int ql1, item i2, int q2, int ql2, item i3, int q3, int ql3, bot b)
 {
+	(q1 = 1 & q2 = 1 & q3 = 1)
 		mis_buy_npc_3	[Kaufe :\n
 			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
 			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			von $b$]
+
+	(q1 = 1 & q2 = 1 & q3 > 1)
+		mis_buy_npc_3_ssp	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			von $b$]
+
+	(q1 = 1 & q2 > 1 & q3 = 1)
+		mis_buy_npc_3_sps	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			von $b$]
+
+	(q1 = 1 & q2 > 1 & q3 > 1)
+		mis_buy_npc_3_spp	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			von $b$]
+
+	(q1 > 1 & q2 = 1 & q3 = 1)
+		mis_buy_npc_3_pss	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			von $b$]
+
+	(q1 > 1 & q2 = 1 & q3 > 1)
+		mis_buy_npc_3_psp	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			von $b$]
+
+	(q1 > 1 & q2 > 1 & q3 = 1)
+		mis_buy_npc_3_pps	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			von $b$]
+
+		mis_buy_npc_3_ppp	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
 			von $b$]
 
 }
@@ -43371,11 +43606,131 @@ MIS_BUY_NPC_3 (item i1, int q1, int ql1, item i2, int q2, int ql2, item i3, int 
 // HASH_VALUE 40EE2231F4E54D92
 MIS_BUY_NPC_4 (item i1, int q1, int ql1, item i2, int q2, int ql2, item i3, int q3, int ql3, item i4, int q4, int ql4, bot b)
 {
+	(q1 = 1 & q2 = 1 & q3 = 1 & q4 = 1)
 		mis_buy_npc_4	[Kaufe :\n
 			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
 			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
 			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			von $b$]
+
+	(q1 = 1 & q2 = 1 & q3 = 1 & q4 > 1)
+		mis_buy_npc_4_sssp	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			von $b$]
+
+	(q1 = 1 & q2 = 1 & q3 > 1 & q4 = 1)
+		mis_buy_npc_4_ssps	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			von $b$]
+
+	(q1 = 1 & q2 = 1 & q3 > 1 & q4 > 1)
+		mis_buy_npc_4_sspp	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			von $b$]
+
+	(q1 = 1 & q2 > 1 & q3 = 1 & q4 = 1)
+		mis_buy_npc_4_spss	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			von $b$]
+
+	(q1 = 1 & q2 > 1 & q3 = 1 & q4 > 1)
+		mis_buy_npc_4_spsp	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			von $b$]
+
+	(q1 = 1 & q2 > 1 & q3 > 1 & q4 = 1)
+		mis_buy_npc_4_spps	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			von $b$]
+
+	(q1 = 1 & q2 > 1 & q3 > 1 & q4 > 1)
+		mis_buy_npc_4_sppp	[Kaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			von $b$]
+
+	(q1 > 1 & q2 = 1 & q3 = 1 & q4 = 1)
+		mis_buy_npc_4_psss	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			von $b$]
+
+	(q1 > 1 & q2 = 1 & q3 = 1 & q4 > 1)
+		mis_buy_npc_4_pssp	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			von $b$]
+
+	(q1 > 1 & q2 = 1 & q3 > 1 & q4 = 1)
+		mis_buy_npc_4_psps	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			von $b$]
+
+	(q1 > 1 & q2 = 1 & q3 > 1 & q4 > 1)
+		mis_buy_npc_4_pspp	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			von $b$]
+
+	(q1 > 1 & q2 > 1 & q3 = 1 & q4 = 1)
+		mis_buy_npc_4_ppss	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			von $b$]
+
+	(q1 > 1 & q2 > 1 & q3 = 1 & q4 > 1)
+		mis_buy_npc_4_ppsp	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			von $b$]
+
+	(q1 > 1 & q2 > 1 & q3 > 1 & q4 = 1)
+		mis_buy_npc_4_ppps	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			von $b$]
+
+		mis_buy_npc_4_pppp	[Kaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
 			von $b$]
 
 }
@@ -43475,37 +43830,202 @@ MIS_CHARGE_POINT (int point_needed, int percent_realized)
 // HASH_VALUE 231EED8E21871FF1
 MIS_CRAFT_1 (item i, int qt,int ql )
 {
+	(qt = 1)
 		mis_craft_1	[Erschaffe $qt$ $i$ mit einer Mindestqualität von $ql$.]
+
+		mis_craft_1_p	[Erschaffe $qt$ $i.p$ mit einer Mindestqualität von $ql$.]
 
 }
 
 // HASH_VALUE F021D9EAA117F9C0
 MIS_CRAFT_2 (item i1, int qt1,int ql1, item i2, int qt2,int ql2 )
 {
+	(qt1 = 1 & qt2 = 1)
 		mis_craft_2	[Erschaffe:\n
 			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$.\n
 			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$.]
+
+	(qt1 = 1 & qt2 > 1)
+		mis_craft_2_sp	[Erschaffe:\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$.]
+
+	(qt1 > 1 & qt2 = 1)
+		mis_craft_2_ps	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$.]
+
+		mis_craft_2_pp	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$.]
 
 }
 
 // HASH_VALUE 0463BBDC498BC4BA
 MIS_CRAFT_3 (item i1, int qt1,int ql1, item i2, int qt2,int ql2, item i3, int qt3,int ql3 )
 {
+	(qt1 = 1 & qt2 = 1 & qt3 = 1)
 		mis_craft_3	[Erschaffe:\n
 			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$.\n
 			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$.\n
 			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$.]
+
+	(qt1 = 1 & qt2 = 1 & qt3 > 1)
+		mis_craft_3_ssp	[Erschaffe:\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$.]
+
+	(qt1 = 1 & qt2 > 1 & qt3 = 1)
+		mis_craft_3_sps	[Erschaffe:\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$.]
+
+	(qt1 = 1 & qt2 > 1 & qt3 > 1)
+		mis_craft_3_spp	[Erschaffe:\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$.]
+
+	(qt1 > 1 & qt2 = 1 & qt3 = 1)
+		mis_craft_3_pss	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$.]
+
+	(qt1 > 1 & qt2 = 1 & qt3 > 1)
+		mis_craft_3_psp	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$.]
+
+	(qt1 > 1 & qt2 > 1 & qt3 = 1)
+		mis_craft_3_pps	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$.]
+
+		mis_craft_3_ppp	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$.]
 
 }
 
 // HASH_VALUE 873DBAD4B03D5FB1
 MIS_CRAFT_4 (item i1, int qt1,int ql1, item i2, int qt2,int ql2, item i3, int qt3,int ql3, item i4, int qt4,int ql4 )
 {
+	(qt1 = 1 & qt2 = 1 & qt3 = 1 & qt4 = 1)
 		mis_craft_4	[Erschaffe:\n
 			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$.\n
 			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$.\n
 			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$.\n
 			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$.]
+
+	(qt1 = 1 & qt2 = 1 & qt3 = 1 & qt4 > 1)
+		mis_craft_4_sssp	[Erschaffe:\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$.\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$.]
+
+	(qt1 = 1 & qt2 = 1 & qt3 > 1 & qt4 = 1)
+		mis_craft_4_ssps	[Erschaffe:\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$.\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$.]
+
+	(qt1 = 1 & qt2 = 1 & qt3 > 1 & qt4 > 1)
+		mis_craft_4_sspp	[Erschaffe:\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$.\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$.]
+
+	(qt1 = 1 & qt2 > 1 & qt3 = 1 & qt4 = 1)
+		mis_craft_4_spss	[Erschaffe:\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$.\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$.]
+
+	(qt1 = 1 & qt2 > 1 & qt3 = 1 & qt4 > 1)
+		mis_craft_4_spsp	[Erschaffe:\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$.\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$.]
+
+	(qt1 = 1 & qt2 > 1 & qt3 > 1 & qt4 = 1)
+		mis_craft_4_spps	[Erschaffe:\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$.\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$.]
+
+	(qt1 = 1 & qt2 > 1 & qt3 > 1 & qt4 > 1)
+		mis_craft_4_sppp	[Erschaffe:\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$.\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$.]
+
+	(qt1 > 1 & qt2 = 1 & qt3 = 1 & qt4 = 1)
+		mis_craft_4_psss	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$.\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$.]
+
+	(qt1 > 1 & qt2 = 1 & qt3 = 1 & qt4 > 1)
+		mis_craft_4_pssp	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$.\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$.]
+
+	(qt1 > 1 & qt2 = 1 & qt3 > 1 & qt4 = 1)
+		mis_craft_4_psps	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$.\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$.]
+
+	(qt1 > 1 & qt2 = 1 & qt3 > 1 & qt4 > 1)
+		mis_craft_4_pspp	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$.\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$.]
+
+	(qt1 > 1 & qt2 > 1 & qt3 = 1 & qt4 = 1)
+		mis_craft_4_ppss	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$.\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$.]
+
+	(qt1 > 1 & qt2 > 1 & qt3 = 1 & qt4 > 1)
+		mis_craft_4_ppsp	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$.\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$.]
+
+	(qt1 > 1 & qt2 > 1 & qt3 > 1 & qt4 = 1)
+		mis_craft_4_ppps	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$.\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$.]
+
+		mis_craft_4_pppp	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$.\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$.\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$.\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$.]
 
 }
 
@@ -43539,22 +44059,160 @@ MIS_CRAFT_6 (item i1, int qt1,int ql1, item i2, int qt2,int ql2, item i3, int qt
 // HASH_VALUE 189C1A943A274B2C
 MIS_CRAFT_NPC_1 (item i, int qt, int ql, int qtt, bot b)
 {
+	(qt = 1 & qtt = 1)
 		mis_craft_npc_1	[Erschaffe:\n
 			- $qt$ $i$ mit einer Mindestqualität von $ql$\n
 			Geben Sie $b$:\n
 			- $qtt$ $i$ mit einer Mindestqualität von $ql$]
+
+	(qt = 1 & qtt > 1)
+		mis_craft_npc_1_sp	[Erschaffe:\n
+			- $qt$ $i$ mit einer Mindestqualität von $ql$\n
+			Geben Sie $b$:\n
+			- $qtt$ $i.p$ mit einer Mindestqualität von $ql$]
+
+	(qt > 1 & qtt = 1)
+		mis_craft_npc_1_ps	[Erschaffe:\n
+			- $qt$ $i.p$ mit einer Mindestqualität von $ql$\n
+			Geben Sie $b$:\n
+			- $qtt$ $i$ mit einer Mindestqualität von $ql$]
+
+		mis_craft_npc_1_pp	[Erschaffe:\n
+			- $qt$ $i.p$ mit einer Mindestqualität von $ql$\n
+			Geben Sie $b$:\n
+			- $qtt$ $i.p$ mit einer Mindestqualität von $ql$]
 
 }
 
 // HASH_VALUE 0A385C3D56D69337
 MIS_CRAFT_NPC_2 (item i1, int qt1, int ql1, int qtt1, item i2, int qt2, int ql2, int qtt2, bot b )
 {
+	(qt1 = 1 & qt2 = 1 & qtt1 = 1 & qtt2 = 1)
 		mis_craft_npc_2	[Erschaffe:\n
 			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
 			Geben Sie $b$:\n
 			- $qtt1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $qtt2$ $i2$ mit einer Mindestqualität von $ql2$]
+
+	(qt1 = 1 & qt2 = 1 & qtt1 = 1 & qtt2 > 1)
+		mis_craft_npc_2_sssp	[Erschaffe:\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			Geben Sie $b$:\n
+			- $qtt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qtt2$ $i2.p$ mit einer Mindestqualität von $ql2$]
+
+	(qt1 = 1 & qt2 = 1 & qtt1 > 1 & qtt2 = 1)
+		mis_craft_npc_2_ssps	[Erschaffe:\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			Geben Sie $b$:\n
+			- $qtt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qtt2$ $i2$ mit einer Mindestqualität von $ql2$]
+
+	(qt1 = 1 & qt2 = 1 & qtt1 > 1 & qtt2 > 1)
+		mis_craft_npc_2_sspp	[Erschaffe:\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			Geben Sie $b$:\n
+			- $qtt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qtt2$ $i2.p$ mit einer Mindestqualität von $ql2$]
+
+	(qt1 = 1 & qt2 > 1 & qtt1 = 1 & qtt2 = 1)
+		mis_craft_npc_2_spss	[Erschaffe:\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			Geben Sie $b$:\n
+			- $qtt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qtt2$ $i2$ mit einer Mindestqualität von $ql2$]
+
+	(qt1 = 1 & qt2 > 1 & qtt1 = 1 & qtt2 > 1)
+		mis_craft_npc_2_spsp	[Erschaffe:\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			Geben Sie $b$:\n
+			- $qtt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qtt2$ $i2.p$ mit einer Mindestqualität von $ql2$]
+
+	(qt1 = 1 & qt2 > 1 & qtt1 > 1 & qtt2 = 1)
+		mis_craft_npc_2_spps	[Erschaffe:\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			Geben Sie $b$:\n
+			- $qtt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qtt2$ $i2$ mit einer Mindestqualität von $ql2$]
+
+	(qt1 = 1 & qt2 > 1 & qtt1 > 1 & qtt2 > 1)
+		mis_craft_npc_2_sppp	[Erschaffe:\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			Geben Sie $b$:\n
+			- $qtt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qtt2$ $i2.p$ mit einer Mindestqualität von $ql2$]
+
+	(qt1 > 1 & qt2 = 1 & qtt1 = 1 & qtt2 = 1)
+		mis_craft_npc_2_psss	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			Geben Sie $b$:\n
+			- $qtt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qtt2$ $i2$ mit einer Mindestqualität von $ql2$]
+
+	(qt1 > 1 & qt2 = 1 & qtt1 = 1 & qtt2 > 1)
+		mis_craft_npc_2_pssp	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			Geben Sie $b$:\n
+			- $qtt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qtt2$ $i2.p$ mit einer Mindestqualität von $ql2$]
+
+	(qt1 > 1 & qt2 = 1 & qtt1 > 1 & qtt2 = 1)
+		mis_craft_npc_2_psps	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			Geben Sie $b$:\n
+			- $qtt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qtt2$ $i2$ mit einer Mindestqualität von $ql2$]
+
+	(qt1 > 1 & qt2 = 1 & qtt1 > 1 & qtt2 > 1)
+		mis_craft_npc_2_pspp	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			Geben Sie $b$:\n
+			- $qtt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qtt2$ $i2.p$ mit einer Mindestqualität von $ql2$]
+
+	(qt1 > 1 & qt2 > 1 & qtt1 = 1 & qtt2 = 1)
+		mis_craft_npc_2_ppss	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			Geben Sie $b$:\n
+			- $qtt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qtt2$ $i2$ mit einer Mindestqualität von $ql2$]
+
+	(qt1 > 1 & qt2 > 1 & qtt1 = 1 & qtt2 > 1)
+		mis_craft_npc_2_ppsp	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			Geben Sie $b$:\n
+			- $qtt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qtt2$ $i2.p$ mit einer Mindestqualität von $ql2$]
+
+	(qt1 > 1 & qt2 > 1 & qtt1 > 1 & qtt2 = 1)
+		mis_craft_npc_2_ppps	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			Geben Sie $b$:\n
+			- $qtt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qtt2$ $i2$ mit einer Mindestqualität von $ql2$]
+
+		mis_craft_npc_2_pppp	[Erschaffe:\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			Geben Sie $b$:\n
+			- $qtt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qtt2$ $i2.p$ mit einer Mindestqualität von $ql2$]
 
 }
 
@@ -43614,37 +44272,202 @@ MIS_FAME_GAIN (faction faction)
 // HASH_VALUE 2422828F89280512
 MIS_FORAGE_1 (item i, int qt,int ql )
 {
+	(qt = 1)
 		mis_forage_1	[Suche nach $qt$ $i$ mit einer Mindestqualität von $ql$.]
+
+		mis_forage_1_p	[Suche nach $qt$ $i.p$ mit einer Mindestqualität von $ql$.]
 
 }
 
 // HASH_VALUE DF1AFF6B19DF0A70
 MIS_FORAGE_2 (item i1, int qt1,int ql1, item i2, int qt2,int ql2 )
 {
+	(qt1 = 1 & qt2 = 1)
 		mis_forage_2	[Suche nach :\n
 			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$]
+
+	(qt1 = 1 & qt2 > 1)
+		mis_forage_2_sp	[Suche nach :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$]
+
+	(qt1 > 1 & qt2 = 1)
+		mis_forage_2_ps	[Suche nach :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$]
+
+		mis_forage_2_pp	[Suche nach :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$]
 
 }
 
 // HASH_VALUE 7D1689CC747BE6EE
 MIS_FORAGE_3 (item i1, int qt1,int ql1, item i2, int qt2,int ql2, item i3, int qt3,int ql3 )
 {
+	(qt1 = 1 & qt2 = 1 & qt3 = 1)
 		mis_forage_3	[Suche nach :\n
 			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
 			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$]
+
+	(qt1 = 1 & qt2 = 1 & qt3 > 1)
+		mis_forage_3_ssp	[Suche nach :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$]
+
+	(qt1 = 1 & qt2 > 1 & qt3 = 1)
+		mis_forage_3_sps	[Suche nach :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$]
+
+	(qt1 = 1 & qt2 > 1 & qt3 > 1)
+		mis_forage_3_spp	[Suche nach :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$]
+
+	(qt1 > 1 & qt2 = 1 & qt3 = 1)
+		mis_forage_3_pss	[Suche nach :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$]
+
+	(qt1 > 1 & qt2 = 1 & qt3 > 1)
+		mis_forage_3_psp	[Suche nach :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$]
+
+	(qt1 > 1 & qt2 > 1 & qt3 = 1)
+		mis_forage_3_pps	[Suche nach :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$]
+
+		mis_forage_3_ppp	[Suche nach :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$]
 
 }
 
 // HASH_VALUE C19BAFFF01B027A8
 MIS_FORAGE_4 (item i1, int qt1,int ql1, item i2, int qt2,int ql2, item i3, int qt3,int ql3, item i4, int qt4,int ql4 )
 {
+	(qt1 = 1 & qt2 = 1 & qt3 = 1 & qt4 = 1)
 		mis_forage_4	[Suche nach :\n
 			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
 			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
 			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(qt1 = 1 & qt2 = 1 & qt3 = 1 & qt4 > 1)
+		mis_forage_4_sssp	[Suche nach :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(qt1 = 1 & qt2 = 1 & qt3 > 1 & qt4 = 1)
+		mis_forage_4_ssps	[Suche nach :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(qt1 = 1 & qt2 = 1 & qt3 > 1 & qt4 > 1)
+		mis_forage_4_sspp	[Suche nach :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(qt1 = 1 & qt2 > 1 & qt3 = 1 & qt4 = 1)
+		mis_forage_4_spss	[Suche nach :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(qt1 = 1 & qt2 > 1 & qt3 = 1 & qt4 > 1)
+		mis_forage_4_spsp	[Suche nach :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(qt1 = 1 & qt2 > 1 & qt3 > 1 & qt4 = 1)
+		mis_forage_4_spps	[Suche nach :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(qt1 = 1 & qt2 > 1 & qt3 > 1 & qt4 > 1)
+		mis_forage_4_sppp	[Suche nach :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(qt1 > 1 & qt2 = 1 & qt3 = 1 & qt4 = 1)
+		mis_forage_4_psss	[Suche nach :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(qt1 > 1 & qt2 = 1 & qt3 = 1 & qt4 > 1)
+		mis_forage_4_pssp	[Suche nach :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(qt1 > 1 & qt2 = 1 & qt3 > 1 & qt4 = 1)
+		mis_forage_4_psps	[Suche nach :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(qt1 > 1 & qt2 = 1 & qt3 > 1 & qt4 > 1)
+		mis_forage_4_pspp	[Suche nach :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(qt1 > 1 & qt2 > 1 & qt3 = 1 & qt4 = 1)
+		mis_forage_4_ppss	[Suche nach :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(qt1 > 1 & qt2 > 1 & qt3 = 1 & qt4 > 1)
+		mis_forage_4_ppsp	[Suche nach :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(qt1 > 1 & qt2 > 1 & qt3 > 1 & qt4 = 1)
+		mis_forage_4_ppps	[Suche nach :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+		mis_forage_4_pppp	[Suche nach :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$]
 
 }
 
@@ -43679,7 +44502,10 @@ MIS_GIVE_CONTROL (place outpost_name)
 // HASH_VALUE 2A02E5C0798BF2AC
 MIS_GIVE_ITEM_1 (item i1, int q1, bot b)
 {
+	(q1 = 1)
 		mis_give_item_1	[Übergib $q1$ $i1$ an $b$.]
+
+		mis_give_item_1_p	[Übergib $q1$ $i1.p$ an $b$.]
 
 }
 
@@ -43743,9 +44569,27 @@ MIS_GIVE_ITEM_12 (item i1, int q1, item i2, int q2, item i3, int q3, item i4, in
 // HASH_VALUE C0E57829A2E24B3B
 MIS_GIVE_ITEM_2 (item i1, int q1, item i2, int q2, bot b)
 {
+	(q1 = 1 & q2 = 1)
 		mis_give_item_2	[Übergib :\n
 			- $q1$ $i1$\n
 			- $q2$ $i2$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1)
+		mis_give_item_2_sp	[Übergib :\n
+			- $q1$ $i1$\n
+			- $q2$ $i2.p$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1)
+		mis_give_item_2_ps	[Übergib :\n
+			- $q1$ $i1.p$\n
+			- $q2$ $i2$\n
+			an $b$]
+
+		mis_give_item_2_pp	[Übergib :\n
+			- $q1$ $i1.p$\n
+			- $q2$ $i2.p$\n
 			an $b$]
 
 }
@@ -43753,10 +44597,59 @@ MIS_GIVE_ITEM_2 (item i1, int q1, item i2, int q2, bot b)
 // HASH_VALUE 2B9B37830CC41FA6
 MIS_GIVE_ITEM_3 (item i1, int q1, item i2, int q2, item i3, int q3, bot b)
 {
+	(q1 = 1 & q2 = 1 & q3 = 1)
 		mis_give_item_3	[Übergib :\n
 			- $q1$ $i1$\n
 			- $q2$ $i2$\n
 			- $q3$ $i3$\n
+			an $b$]
+
+	(q1 = 1 & q2 = 1 & q3 > 1)
+		mis_give_item_3_ssp	[Übergib :\n
+			- $q1$ $i1$\n
+			- $q2$ $i2$\n
+			- $q3$ $i3.p$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1 & q3 = 1)
+		mis_give_item_3_sps	[Übergib :\n
+			- $q1$ $i1$\n
+			- $q2$ $i2.p$\n
+			- $q3$ $i3$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1 & q3 > 1)
+		mis_give_item_3_spp	[Übergib :\n
+			- $q1$ $i1$\n
+			- $q2$ $i2.p$\n
+			- $q3$ $i3.p$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1 & q3 = 1)
+		mis_give_item_3_pss	[Übergib :\n
+			- $q1$ $i1.p$\n
+			- $q2$ $i2$\n
+			- $q3$ $i3$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1 & q3 > 1)
+		mis_give_item_3_psp	[Übergib :\n
+			- $q1$ $i1.p$\n
+			- $q2$ $i2$\n
+			- $q3$ $i3.p$\n
+			an $b$]
+
+	(q1 > 1 & q2 > 1 & q3 = 1)
+		mis_give_item_3_pps	[Übergib :\n
+			- $q1$ $i1.p$\n
+			- $q2$ $i2.p$\n
+			- $q3$ $i3$\n
+			an $b$]
+
+		mis_give_item_3_ppp	[Übergib :\n
+			- $q1$ $i1.p$\n
+			- $q2$ $i2.p$\n
+			- $q3$ $i3.p$\n
 			an $b$]
 
 }
@@ -43764,11 +44657,131 @@ MIS_GIVE_ITEM_3 (item i1, int q1, item i2, int q2, item i3, int q3, bot b)
 // HASH_VALUE 6EAFBE368006486C
 MIS_GIVE_ITEM_4 (item i1, int q1, item i2, int q2, item i3, int q3, item i4, int q4, bot b)
 {
+	(q1 = 1 & q2 = 1 & q3 = 1 & q4 = 1)
 		mis_give_item_4	[Übergib :\n
 			- $q1$ $i1$\n
 			- $q2$ $i2$\n
 			- $q3$ $i3$\n
 			- $q4$ $i4$\n
+			an $b$]
+
+	(q1 = 1 & q2 = 1 & q3 = 1 & q4 > 1)
+		mis_give_item_4_sssp	[Übergib :\n
+			- $q1$ $i1$\n
+			- $q2$ $i2$\n
+			- $q3$ $i3$\n
+			- $q4$ $i4.p$\n
+			an $b$]
+
+	(q1 = 1 & q2 = 1 & q3 > 1 & q4 = 1)
+		mis_give_item_4_ssps	[Übergib :\n
+			- $q1$ $i1$\n
+			- $q2$ $i2$\n
+			- $q3$ $i3.p$\n
+			- $q4$ $i4$\n
+			an $b$]
+
+	(q1 = 1 & q2 = 1 & q3 > 1 & q4 > 1)
+		mis_give_item_4_sspp	[Übergib :\n
+			- $q1$ $i1$\n
+			- $q2$ $i2$\n
+			- $q3$ $i3.p$\n
+			- $q4$ $i4.p$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1 & q3 = 1 & q4 = 1)
+		mis_give_item_4_spss	[Übergib :\n
+			- $q1$ $i1$\n
+			- $q2$ $i2.p$\n
+			- $q3$ $i3$\n
+			- $q4$ $i4$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1 & q3 = 1 & q4 > 1)
+		mis_give_item_4_spsp	[Übergib :\n
+			- $q1$ $i1$\n
+			- $q2$ $i2.p$\n
+			- $q3$ $i3$\n
+			- $q4$ $i4.p$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1 & q3 > 1 & q4 = 1)
+		mis_give_item_4_spps	[Übergib :\n
+			- $q1$ $i1$\n
+			- $q2$ $i2.p$\n
+			- $q3$ $i3.p$\n
+			- $q4$ $i4$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1 & q3 > 1 & q4 > 1)
+		mis_give_item_4_sppp	[Übergib :\n
+			- $q1$ $i1$\n
+			- $q2$ $i2.p$\n
+			- $q3$ $i3.p$\n
+			- $q4$ $i4.p$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1 & q3 = 1 & q4 = 1)
+		mis_give_item_4_psss	[Übergib :\n
+			- $q1$ $i1.p$\n
+			- $q2$ $i2$\n
+			- $q3$ $i3$\n
+			- $q4$ $i4$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1 & q3 = 1 & q4 > 1)
+		mis_give_item_4_pssp	[Übergib :\n
+			- $q1$ $i1.p$\n
+			- $q2$ $i2$\n
+			- $q3$ $i3$\n
+			- $q4$ $i4.p$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1 & q3 > 1 & q4 = 1)
+		mis_give_item_4_psps	[Übergib :\n
+			- $q1$ $i1.p$\n
+			- $q2$ $i2$\n
+			- $q3$ $i3.p$\n
+			- $q4$ $i4$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1 & q3 > 1 & q4 > 1)
+		mis_give_item_4_pspp	[Übergib :\n
+			- $q1$ $i1.p$\n
+			- $q2$ $i2$\n
+			- $q3$ $i3.p$\n
+			- $q4$ $i4.p$\n
+			an $b$]
+
+	(q1 > 1 & q2 > 1 & q3 = 1 & q4 = 1)
+		mis_give_item_4_ppss	[Übergib :\n
+			- $q1$ $i1.p$\n
+			- $q2$ $i2.p$\n
+			- $q3$ $i3$\n
+			- $q4$ $i4$\n
+			an $b$]
+
+	(q1 > 1 & q2 > 1 & q3 = 1 & q4 > 1)
+		mis_give_item_4_ppsp	[Übergib :\n
+			- $q1$ $i1.p$\n
+			- $q2$ $i2.p$\n
+			- $q3$ $i3$\n
+			- $q4$ $i4.p$\n
+			an $b$]
+
+	(q1 > 1 & q2 > 1 & q3 > 1 & q4 = 1)
+		mis_give_item_4_ppps	[Übergib :\n
+			- $q1$ $i1.p$\n
+			- $q2$ $i2.p$\n
+			- $q3$ $i3.p$\n
+			- $q4$ $i4$\n
+			an $b$]
+
+		mis_give_item_4_pppp	[Übergib :\n
+			- $q1$ $i1.p$\n
+			- $q2$ $i2.p$\n
+			- $q3$ $i3.p$\n
+			- $q4$ $i4.p$\n
 			an $b$]
 
 }
@@ -43860,7 +44873,10 @@ MIS_GIVE_ITEM_MENU (int item_count)
 // HASH_VALUE 189D95F60A4DF8A6
 MIS_GIVE_ITEM_QUAL_1 (item i1, int q1, int ql1, bot b)
 {
+	(q1 = 1)
 		mis_give_item_qual_1	[Übergib $q1$ $i1$ mit einer Mindestqualität von $ql1$ an $b$.]
+
+		mis_give_item_qual_1_p	[Übergib $q1$ $i1.p$ mit einer Mindestqualität von $ql1$ an $b$.]
 
 }
 
@@ -43924,9 +44940,27 @@ MIS_GIVE_ITEM_QUAL_12 (item i1, int q1, int ql1, item i2, int q2, int ql2, item 
 // HASH_VALUE E1BD248CAE4713EC
 MIS_GIVE_ITEM_QUAL_2 (item i1, int q1, int ql1, item i2, int q2, int ql2, bot b)
 {
+	(q1 = 1 & q2 = 1)
 		mis_give_item_qual_2	[Übergib :\n
 			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1)
+		mis_give_item_qual_2_sp	[Übergib :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1)
+		mis_give_item_qual_2_ps	[Übergib :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			an $b$]
+
+		mis_give_item_qual_2_pp	[Übergib :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
 			an $b$]
 
 }
@@ -43934,10 +44968,59 @@ MIS_GIVE_ITEM_QUAL_2 (item i1, int q1, int ql1, item i2, int q2, int ql2, bot b)
 // HASH_VALUE 74E816790EC5EBEF
 MIS_GIVE_ITEM_QUAL_3 (item i1, int q1, int ql1, item i2, int q2, int ql2, item i3, int q3, int ql3, bot b)
 {
+	(q1 = 1 & q2 = 1 & q3 = 1)
 		mis_give_item_qual_3	[Übergib :\n
 			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
 			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			an $b$]
+
+	(q1 = 1 & q2 = 1 & q3 > 1)
+		mis_give_item_qual_3_ssp	[Übergib :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1 & q3 = 1)
+		mis_give_item_qual_3_sps	[Übergib :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1 & q3 > 1)
+		mis_give_item_qual_3_spp	[Übergib :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1 & q3 = 1)
+		mis_give_item_qual_3_pss	[Übergib :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1 & q3 > 1)
+		mis_give_item_qual_3_psp	[Übergib :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			an $b$]
+
+	(q1 > 1 & q2 > 1 & q3 = 1)
+		mis_give_item_qual_3_pps	[Übergib :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			an $b$]
+
+		mis_give_item_qual_3_ppp	[Übergib :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
 			an $b$]
 
 }
@@ -43945,11 +45028,131 @@ MIS_GIVE_ITEM_QUAL_3 (item i1, int q1, int ql1, item i2, int q2, int ql2, item i
 // HASH_VALUE 839441223D09CED5
 MIS_GIVE_ITEM_QUAL_4 (item i1, int q1, int ql1, item i2, int q2, int ql2, item i3, int q3, int ql3, item i4, int q4, int ql4, bot b)
 {
+	(q1 = 1 & q2 = 1 & q3 = 1 & q4 = 1)
 		mis_give_item_qual_4	[Übergib :\n
 			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
 			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
 			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 = 1 & q2 = 1 & q3 = 1 & q4 > 1)
+		mis_give_item_qual_4_sssp	[Übergib :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 = 1 & q2 = 1 & q3 > 1 & q4 = 1)
+		mis_give_item_qual_4_ssps	[Übergib :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 = 1 & q2 = 1 & q3 > 1 & q4 > 1)
+		mis_give_item_qual_4_sspp	[Übergib :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1 & q3 = 1 & q4 = 1)
+		mis_give_item_qual_4_spss	[Übergib :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1 & q3 = 1 & q4 > 1)
+		mis_give_item_qual_4_spsp	[Übergib :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1 & q3 > 1 & q4 = 1)
+		mis_give_item_qual_4_spps	[Übergib :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1 & q3 > 1 & q4 > 1)
+		mis_give_item_qual_4_sppp	[Übergib :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1 & q3 = 1 & q4 = 1)
+		mis_give_item_qual_4_psss	[Übergib :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1 & q3 = 1 & q4 > 1)
+		mis_give_item_qual_4_pssp	[Übergib :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1 & q3 > 1 & q4 = 1)
+		mis_give_item_qual_4_psps	[Übergib :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1 & q3 > 1 & q4 > 1)
+		mis_give_item_qual_4_pspp	[Übergib :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 > 1 & q2 > 1 & q3 = 1 & q4 = 1)
+		mis_give_item_qual_4_ppss	[Übergib :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 > 1 & q2 > 1 & q3 = 1 & q4 > 1)
+		mis_give_item_qual_4_ppsp	[Übergib :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 > 1 & q2 > 1 & q3 > 1 & q4 = 1)
+		mis_give_item_qual_4_ppps	[Übergib :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+		mis_give_item_qual_4_pppp	[Übergib :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
 			an $b$]
 
 }
@@ -44449,16 +45652,37 @@ MIS_LOOT_ITEM_4 (item i1, item i2, item i3, item i4)
 // HASH_VALUE 1590DC3B80BFD0C5
 MIS_LOOT_MP_1 (item i1, int qt1, int ql1)
 {
+	(qt1 = 1)
 		mis_loot_mp_1	[Plündere $qt1$ $i1$ mit einer Mindestqualität von $ql1$ von einer toten Kreatur.]
+
+		mis_loot_mp_1_p	[Plündere $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$ von einer toten Kreatur.]
 
 }
 
 // HASH_VALUE DB199B0E7FAF8660
 MIS_LOOT_MP_2 (item i1, int qt1, int ql1, item i2, int qt2, int ql2)
 {
+	(qt1 = 1 & qt2 = 1)
 		mis_loot_mp_2	[Plündere :\n
 			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			von einer toten Kreatur.]
+
+	(qt1 = 1 & qt2 > 1)
+		mis_loot_mp_2_sp	[Plündere :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			von einer toten Kreatur.]
+
+	(qt1 > 1 & qt2 = 1)
+		mis_loot_mp_2_ps	[Plündere :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			von einer toten Kreatur.]
+
+		mis_loot_mp_2_pp	[Plündere :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
 			von einer toten Kreatur.]
 
 }
@@ -44466,10 +45690,59 @@ MIS_LOOT_MP_2 (item i1, int qt1, int ql1, item i2, int qt2, int ql2)
 // HASH_VALUE 27438C5C3AD7B3CB
 MIS_LOOT_MP_3 (item i1, int qt1, int ql1, item i2, int qt2, int ql2, item i3, int qt3, int ql3)
 {
+	(qt1 = 1 & qt2 = 1 & qt3 = 1)
 		mis_loot_mp_3	[Plündere :\n
 			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
 			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			von einer toten Kreatur.]
+
+	(qt1 = 1 & qt2 = 1 & qt3 > 1)
+		mis_loot_mp_3_ssp	[Plündere :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			von einer toten Kreatur.]
+
+	(qt1 = 1 & qt2 > 1 & qt3 = 1)
+		mis_loot_mp_3_sps	[Plündere :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			von einer toten Kreatur.]
+
+	(qt1 = 1 & qt2 > 1 & qt3 > 1)
+		mis_loot_mp_3_spp	[Plündere :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			von einer toten Kreatur.]
+
+	(qt1 > 1 & qt2 = 1 & qt3 = 1)
+		mis_loot_mp_3_pss	[Plündere :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			von einer toten Kreatur.]
+
+	(qt1 > 1 & qt2 = 1 & qt3 > 1)
+		mis_loot_mp_3_psp	[Plündere :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			von einer toten Kreatur.]
+
+	(qt1 > 1 & qt2 > 1 & qt3 = 1)
+		mis_loot_mp_3_pps	[Plündere :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			von einer toten Kreatur.]
+
+		mis_loot_mp_3_ppp	[Plündere :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
 			von einer toten Kreatur.]
 
 }
@@ -44477,11 +45750,131 @@ MIS_LOOT_MP_3 (item i1, int qt1, int ql1, item i2, int qt2, int ql2, item i3, in
 // HASH_VALUE 4BE40B211DB89F64
 MIS_LOOT_MP_4 (item i1, int qt1, int ql1, item i2, int qt2, int ql2, item i3, int qt3, int ql3, item i4, int qt4, int ql4)
 {
+	(qt1 = 1 & qt2 = 1 & qt3 = 1 & qt4 = 1)
 		mis_loot_mp_4	[Plündere :\n
 			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
 			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
 			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			von einer toten Kreatur.]
+
+	(qt1 = 1 & qt2 = 1 & qt3 = 1 & qt4 > 1)
+		mis_loot_mp_4_sssp	[Plündere :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			von einer toten Kreatur.]
+
+	(qt1 = 1 & qt2 = 1 & qt3 > 1 & qt4 = 1)
+		mis_loot_mp_4_ssps	[Plündere :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			von einer toten Kreatur.]
+
+	(qt1 = 1 & qt2 = 1 & qt3 > 1 & qt4 > 1)
+		mis_loot_mp_4_sspp	[Plündere :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			von einer toten Kreatur.]
+
+	(qt1 = 1 & qt2 > 1 & qt3 = 1 & qt4 = 1)
+		mis_loot_mp_4_spss	[Plündere :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			von einer toten Kreatur.]
+
+	(qt1 = 1 & qt2 > 1 & qt3 = 1 & qt4 > 1)
+		mis_loot_mp_4_spsp	[Plündere :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			von einer toten Kreatur.]
+
+	(qt1 = 1 & qt2 > 1 & qt3 > 1 & qt4 = 1)
+		mis_loot_mp_4_spps	[Plündere :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			von einer toten Kreatur.]
+
+	(qt1 = 1 & qt2 > 1 & qt3 > 1 & qt4 > 1)
+		mis_loot_mp_4_sppp	[Plündere :\n
+			- $qt1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			von einer toten Kreatur.]
+
+	(qt1 > 1 & qt2 = 1 & qt3 = 1 & qt4 = 1)
+		mis_loot_mp_4_psss	[Plündere :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			von einer toten Kreatur.]
+
+	(qt1 > 1 & qt2 = 1 & qt3 = 1 & qt4 > 1)
+		mis_loot_mp_4_pssp	[Plündere :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			von einer toten Kreatur.]
+
+	(qt1 > 1 & qt2 = 1 & qt3 > 1 & qt4 = 1)
+		mis_loot_mp_4_psps	[Plündere :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			von einer toten Kreatur.]
+
+	(qt1 > 1 & qt2 = 1 & qt3 > 1 & qt4 > 1)
+		mis_loot_mp_4_pspp	[Plündere :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			von einer toten Kreatur.]
+
+	(qt1 > 1 & qt2 > 1 & qt3 = 1 & qt4 = 1)
+		mis_loot_mp_4_ppss	[Plündere :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			von einer toten Kreatur.]
+
+	(qt1 > 1 & qt2 > 1 & qt3 = 1 & qt4 > 1)
+		mis_loot_mp_4_ppsp	[Plündere :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			von einer toten Kreatur.]
+
+	(qt1 > 1 & qt2 > 1 & qt3 > 1 & qt4 = 1)
+		mis_loot_mp_4_ppps	[Plündere :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			von einer toten Kreatur.]
+
+		mis_loot_mp_4_pppp	[Plündere :\n
+			- $qt1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $qt2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $qt3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $qt4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
 			von einer toten Kreatur.]
 
 }
@@ -44805,37 +46198,202 @@ MIS_REMV_BRICK_NPC_4 (sbrick b1, sbrick b2, sbrick b3, sbrick b4, bot b)
 // HASH_VALUE 50B4BF081D374004
 MIS_SELL_1 (item i1, int q1, int ql1)
 {
+	(q1 = 1)
 		mis_sell_1	[Verkaufe $q1$ $i1$ mit einer Mindestqualität von $ql1$]
+
+		mis_sell_1_p	[Verkaufe $q1$ $i1.p$ mit einer Mindestqualität von $ql1$]
 
 }
 
 // HASH_VALUE EC6701302E6DFD5E
 MIS_SELL_2 (item i1, int q1, int ql1, item i2, int q2, int ql2)
 {
+	(q1 = 1 & q2 = 1)
 		mis_sell_2	[Verkaufe :\n
 			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $q2$ $i2$ mit einer Mindestqualität von $ql2$]
+
+	(q1 = 1 & q2 > 1)
+		mis_sell_2_sp	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$]
+
+	(q1 > 1 & q2 = 1)
+		mis_sell_2_ps	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$]
+
+		mis_sell_2_pp	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$]
 
 }
 
 // HASH_VALUE 1A118D8992438CD1
 MIS_SELL_3 (item i1, int q1, int ql1, item i2, int q2, int ql2, item i3, int q3, int ql3)
 {
+	(q1 = 1 & q2 = 1 & q3 = 1)
 		mis_sell_3	[Verkaufe :\n
 			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
 			- $q3$ $i3$ mit einer Mindestqualität von $ql3$]
+
+	(q1 = 1 & q2 = 1 & q3 > 1)
+		mis_sell_3_ssp	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$]
+
+	(q1 = 1 & q2 > 1 & q3 = 1)
+		mis_sell_3_sps	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$]
+
+	(q1 = 1 & q2 > 1 & q3 > 1)
+		mis_sell_3_spp	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$]
+
+	(q1 > 1 & q2 = 1 & q3 = 1)
+		mis_sell_3_pss	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$]
+
+	(q1 > 1 & q2 = 1 & q3 > 1)
+		mis_sell_3_psp	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$]
+
+	(q1 > 1 & q2 > 1 & q3 = 1)
+		mis_sell_3_pps	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$]
+
+		mis_sell_3_ppp	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$]
 
 }
 
 // HASH_VALUE C4685E1A1616A3F1
 MIS_SELL_4 (item i1, int q1, int ql1, item i2, int q2, int ql2, item i3, int q3, int ql3, item i4, int q4, int ql4)
 {
+	(q1 = 1 & q2 = 1 & q3 = 1 & q4 = 1)
 		mis_sell_4	[Verkaufe :\n
 			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
 			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
 			- $q4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(q1 = 1 & q2 = 1 & q3 = 1 & q4 > 1)
+		mis_sell_4_sssp	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(q1 = 1 & q2 = 1 & q3 > 1 & q4 = 1)
+		mis_sell_4_ssps	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(q1 = 1 & q2 = 1 & q3 > 1 & q4 > 1)
+		mis_sell_4_sspp	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(q1 = 1 & q2 > 1 & q3 = 1 & q4 = 1)
+		mis_sell_4_spss	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(q1 = 1 & q2 > 1 & q3 = 1 & q4 > 1)
+		mis_sell_4_spsp	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(q1 = 1 & q2 > 1 & q3 > 1 & q4 = 1)
+		mis_sell_4_spps	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(q1 = 1 & q2 > 1 & q3 > 1 & q4 > 1)
+		mis_sell_4_sppp	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(q1 > 1 & q2 = 1 & q3 = 1 & q4 = 1)
+		mis_sell_4_psss	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(q1 > 1 & q2 = 1 & q3 = 1 & q4 > 1)
+		mis_sell_4_pssp	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(q1 > 1 & q2 = 1 & q3 > 1 & q4 = 1)
+		mis_sell_4_psps	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(q1 > 1 & q2 = 1 & q3 > 1 & q4 > 1)
+		mis_sell_4_pspp	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(q1 > 1 & q2 > 1 & q3 = 1 & q4 = 1)
+		mis_sell_4_ppss	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+	(q1 > 1 & q2 > 1 & q3 = 1 & q4 > 1)
+		mis_sell_4_ppsp	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$]
+
+	(q1 > 1 & q2 > 1 & q3 > 1 & q4 = 1)
+		mis_sell_4_ppps	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$]
+
+		mis_sell_4_pppp	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$]
 
 }
 
@@ -44843,16 +46401,37 @@ MIS_SELL_4 (item i1, int q1, int ql1, item i2, int q2, int ql2, item i3, int q3,
 // HASH_VALUE 50BF17AAFB57F4F8
 MIS_SELL_NPC_1 (item i1, int q1, int ql1, bot b)
 {
+	(q1 = 1)
 		mis_sell_npc_1	[Verkaufe $q1$ $i1$ mit einer Mindestqualität von $ql1$ an $b$]
+
+		mis_sell_npc_1_p	[Verkaufe $q1$ $i1.p$ mit einer Mindestqualität von $ql1$ an $b$]
 
 }
 
 // HASH_VALUE 6D5189D4EF0ED1C7
 MIS_SELL_NPC_2 (item i1, int q1, int ql1, item i2, int q2, int ql2, bot b)
 {
+	(q1 = 1 & q2 = 1)
 		mis_sell_npc_2	[Verkaufe :\n
 			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1)
+		mis_sell_npc_2_sp	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1)
+		mis_sell_npc_2_ps	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			an $b$]
+
+		mis_sell_npc_2_pp	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
 			an $b$]
 
 }
@@ -44860,10 +46439,59 @@ MIS_SELL_NPC_2 (item i1, int q1, int ql1, item i2, int q2, int ql2, bot b)
 // HASH_VALUE 0C25E80E1F558F56
 MIS_SELL_NPC_3 (item i1, int q1, int ql1, item i2, int q2, int ql2, item i3, int q3, int ql3, bot b)
 {
+	(q1 = 1 & q2 = 1 & q3 = 1)
 		mis_sell_npc_3	[Verkaufe :\n
 			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
 			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			an $b$]
+
+	(q1 = 1 & q2 = 1 & q3 > 1)
+		mis_sell_npc_3_ssp	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1 & q3 = 1)
+		mis_sell_npc_3_sps	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1 & q3 > 1)
+		mis_sell_npc_3_spp	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1 & q3 = 1)
+		mis_sell_npc_3_pss	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1 & q3 > 1)
+		mis_sell_npc_3_psp	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			an $b$]
+
+	(q1 > 1 & q2 > 1 & q3 = 1)
+		mis_sell_npc_3_pps	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			an $b$]
+
+		mis_sell_npc_3_ppp	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
 			an $b$]
 
 }
@@ -44871,11 +46499,131 @@ MIS_SELL_NPC_3 (item i1, int q1, int ql1, item i2, int q2, int ql2, item i3, int
 // HASH_VALUE F2032C3F02ABC09F
 MIS_SELL_NPC_4 (item i1, int q1, int ql1, item i2, int q2, int ql2, item i3, int q3, int ql3, item i4, int q4, int ql4, bot b)
 {
+	(q1 = 1 & q2 = 1 & q3 = 1 & q4 = 1)
 		mis_sell_npc_4	[Verkaufe :\n
 			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
 			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
 			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
 			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 = 1 & q2 = 1 & q3 = 1 & q4 > 1)
+		mis_sell_npc_4_sssp	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 = 1 & q2 = 1 & q3 > 1 & q4 = 1)
+		mis_sell_npc_4_ssps	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 = 1 & q2 = 1 & q3 > 1 & q4 > 1)
+		mis_sell_npc_4_sspp	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1 & q3 = 1 & q4 = 1)
+		mis_sell_npc_4_spss	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1 & q3 = 1 & q4 > 1)
+		mis_sell_npc_4_spsp	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1 & q3 > 1 & q4 = 1)
+		mis_sell_npc_4_spps	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 = 1 & q2 > 1 & q3 > 1 & q4 > 1)
+		mis_sell_npc_4_sppp	[Verkaufe :\n
+			- $q1$ $i1$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1 & q3 = 1 & q4 = 1)
+		mis_sell_npc_4_psss	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1 & q3 = 1 & q4 > 1)
+		mis_sell_npc_4_pssp	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1 & q3 > 1 & q4 = 1)
+		mis_sell_npc_4_psps	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 > 1 & q2 = 1 & q3 > 1 & q4 > 1)
+		mis_sell_npc_4_pspp	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 > 1 & q2 > 1 & q3 = 1 & q4 = 1)
+		mis_sell_npc_4_ppss	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 > 1 & q2 > 1 & q3 = 1 & q4 > 1)
+		mis_sell_npc_4_ppsp	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+	(q1 > 1 & q2 > 1 & q3 > 1 & q4 = 1)
+		mis_sell_npc_4_ppps	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4$ mit einer Mindestqualität von $ql4$\n
+			an $b$]
+
+		mis_sell_npc_4_pppp	[Verkaufe :\n
+			- $q1$ $i1.p$ mit einer Mindestqualität von $ql1$\n
+			- $q2$ $i2.p$ mit einer Mindestqualität von $ql2$\n
+			- $q3$ $i3.p$ mit einer Mindestqualität von $ql3$\n
+			- $q4$ $i4.p$ mit einer Mindestqualität von $ql4$\n
 			an $b$]
 
 }
@@ -58546,54 +60294,208 @@ TEMPLATE_TASK_CRAFT_9_TITLE (bot giver, int random, faction f)
 // HASH_VALUE 9C6B91987BFE0A01
 TEMPLATE_TASK_CRAFT_INTRO_1 (bot giver, item i1, int qt1, int ql1, int reward, int timelimit, int random, faction f)
 {
-	(reward > 0 & timelimit = 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1)
 		template_task_craft_intro_1_money	[Wenn du $qt1$ $i1$ der Qualität $ql1$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.]
 
-	(reward > 0 & timelimit > 0)
+	(reward > 0 & timelimit = 0)
+		template_task_craft_intro_1_money_p	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1)
 		template_task_craft_intro_1_money_timed	[Wenn du $qt1$ $i1$ der Qualität $ql1$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.\n
 			Doch schnell, es ist sehr dringend!]
 
-	(timelimit > 0)
+	(reward > 0 & timelimit > 0)
+		template_task_craft_intro_1_money_timed_p	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1)
 		template_task_craft_intro_1_fame_timed	[Wenn du $qt1$ $i1$ der Qualität $ql1$ herstellst, werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
 			Doch schnell, es ist sehr dringend!]
 
+	(timelimit > 0)
+		template_task_craft_intro_1_fame_timed_p	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ herstellst, werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(qt1 = 1)
 		template_task_craft_intro_1_fame	[Wenn du $qt1$ $i1$ der Qualität $ql1$ herstellst, werden $f.mda$ $f.member$ dir dafür dankbar sein]
+
+		template_task_craft_intro_1_fame_p	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ herstellst, werden $f.mda$ $f.member$ dir dafür dankbar sein]
 
 }
 
 // HASH_VALUE CC62F3BF77079601
 TEMPLATE_TASK_CRAFT_INTRO_2 (bot giver, item i1, int qt1, int ql1, item i2, int qt2, int ql2, int reward, int timelimit, int random, faction f)
 {
-	(reward > 0 & timelimit = 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 = 1)
 		template_task_craft_intro_2_money	[Wenn du $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.]
 
-	(reward > 0 & timelimit > 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 > 1)
+		template_task_craft_intro_2_money_sp	[Wenn du $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 > 1 & qt2 = 1)
+		template_task_craft_intro_2_money_ps	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0)
+		template_task_craft_intro_2_money_pp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 = 1)
 		template_task_craft_intro_2_money_timed	[Wenn du $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.\n
 			Doch schnell, es ist sehr dringend!]
 
-	(timelimit > 0)
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 > 1)
+		template_task_craft_intro_2_money_timed_sp	[Wenn du $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 > 1 & qt2 = 1)
+		template_task_craft_intro_2_money_timed_ps	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0)
+		template_task_craft_intro_2_money_timed_pp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1 & qt2 = 1)
 		template_task_craft_intro_2_fame_timed	[Wenn du $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$ herstellst, werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
 			Doch schnell, es ist sehr dringend!]
 
+	(timelimit > 0 & qt1 = 1 & qt2 > 1)
+		template_task_craft_intro_2_fame_timed_sp	[Wenn du $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$ herstellst, werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 > 1 & qt2 = 1)
+		template_task_craft_intro_2_fame_timed_ps	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$ herstellst, werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0)
+		template_task_craft_intro_2_fame_timed_pp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$ herstellst, werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(qt1 = 1 & qt2 = 1)
 		template_task_craft_intro_2_fame	[Wenn du $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$ herstellst, werden $f.mda$ $f.member$ dir dafür dankbar sein.]
+
+	(qt1 = 1 & qt2 > 1)
+		template_task_craft_intro_2_fame_sp	[Wenn du $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$ herstellst, werden $f.mda$ $f.member$ dir dafür dankbar sein.]
+
+	(qt1 > 1 & qt2 = 1)
+		template_task_craft_intro_2_fame_ps	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$ herstellst, werden $f.mda$ $f.member$ dir dafür dankbar sein.]
+
+		template_task_craft_intro_2_fame_pp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$ herstellst, werden $f.mda$ $f.member$ dir dafür dankbar sein.]
 
 }
 
 // HASH_VALUE D204740C0D30223E
 TEMPLATE_TASK_CRAFT_INTRO_3 (bot giver, item i1, int qt1, int ql1, item i2, int qt2, int ql2, item i3, int qt3, int ql3, int reward, int timelimit, int random, faction f)
 {
-	(reward > 0 & timelimit = 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 = 1 & qt3 = 1)
 		template_task_craft_intro_3_money	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.]
 
-	(reward > 0 & timelimit > 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 = 1 & qt3 > 1)
+		template_task_craft_intro_3_money_ssp	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 > 1 & qt3 = 1)
+		template_task_craft_intro_3_money_sps	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 > 1 & qt3 > 1)
+		template_task_craft_intro_3_money_spp	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 > 1 & qt2 = 1 & qt3 = 1)
+		template_task_craft_intro_3_money_pss	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 > 1 & qt2 = 1 & qt3 > 1)
+		template_task_craft_intro_3_money_psp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 > 1 & qt2 > 1 & qt3 = 1)
+		template_task_craft_intro_3_money_pps	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0)
+		template_task_craft_intro_3_money_ppp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 = 1 & qt3 = 1)
 		template_task_craft_intro_3_money_timed	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.\n
 			Doch schnell, es ist sehr dringend!]
 
-	(timelimit > 0)
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 = 1 & qt3 > 1)
+		template_task_craft_intro_3_money_timed_ssp	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 > 1 & qt3 = 1)
+		template_task_craft_intro_3_money_timed_sps	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 > 1 & qt3 > 1)
+		template_task_craft_intro_3_money_timed_spp	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 > 1 & qt2 = 1 & qt3 = 1)
+		template_task_craft_intro_3_money_timed_pss	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 > 1 & qt2 = 1 & qt3 > 1)
+		template_task_craft_intro_3_money_timed_psp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 > 1 & qt2 > 1 & qt3 = 1)
+		template_task_craft_intro_3_money_timed_pps	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0)
+		template_task_craft_intro_3_money_timed_ppp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ herstellen kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1 & qt2 = 1 & qt3 = 1)
 		template_task_craft_intro_3_fame_timed	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ herstellst, werden $f.mda$ $f.member$ dir dankbar sein.\n
 			Doch schnell, es ist sehr dringend!]
 
+	(timelimit > 0 & qt1 = 1 & qt2 = 1 & qt3 > 1)
+		template_task_craft_intro_3_fame_timed_ssp	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ herstellst, werden $f.mda$ $f.member$ dir dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1 & qt2 > 1 & qt3 = 1)
+		template_task_craft_intro_3_fame_timed_sps	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ herstellst, werden $f.mda$ $f.member$ dir dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1 & qt2 > 1 & qt3 > 1)
+		template_task_craft_intro_3_fame_timed_spp	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ herstellst, werden $f.mda$ $f.member$ dir dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 > 1 & qt2 = 1 & qt3 = 1)
+		template_task_craft_intro_3_fame_timed_pss	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ herstellst, werden $f.mda$ $f.member$ dir dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 > 1 & qt2 = 1 & qt3 > 1)
+		template_task_craft_intro_3_fame_timed_psp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ herstellst, werden $f.mda$ $f.member$ dir dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 > 1 & qt2 > 1 & qt3 = 1)
+		template_task_craft_intro_3_fame_timed_pps	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ herstellst, werden $f.mda$ $f.member$ dir dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0)
+		template_task_craft_intro_3_fame_timed_ppp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ herstellst, werden $f.mda$ $f.member$ dir dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(qt1 = 1 & qt2 = 1 & qt3 = 1)
 		template_task_craft_intro_3_fame	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ herstellst, werden $f.mda$ $f.member$ dir dankbar sein]
+
+	(qt1 = 1 & qt2 = 1 & qt3 > 1)
+		template_task_craft_intro_3_fame_ssp	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ herstellst, werden $f.mda$ $f.member$ dir dankbar sein]
+
+	(qt1 = 1 & qt2 > 1 & qt3 = 1)
+		template_task_craft_intro_3_fame_sps	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ herstellst, werden $f.mda$ $f.member$ dir dankbar sein]
+
+	(qt1 = 1 & qt2 > 1 & qt3 > 1)
+		template_task_craft_intro_3_fame_spp	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ herstellst, werden $f.mda$ $f.member$ dir dankbar sein]
+
+	(qt1 > 1 & qt2 = 1 & qt3 = 1)
+		template_task_craft_intro_3_fame_pss	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ herstellst, werden $f.mda$ $f.member$ dir dankbar sein]
+
+	(qt1 > 1 & qt2 = 1 & qt3 > 1)
+		template_task_craft_intro_3_fame_psp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ herstellst, werden $f.mda$ $f.member$ dir dankbar sein]
+
+	(qt1 > 1 & qt2 > 1 & qt3 = 1)
+		template_task_craft_intro_3_fame_pps	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ herstellst, werden $f.mda$ $f.member$ dir dankbar sein]
+
+		template_task_craft_intro_3_fame_ppp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ herstellst, werden $f.mda$ $f.member$ dir dankbar sein]
 
 }
 
@@ -60350,108 +62252,416 @@ TEMPLATE_TASK_FORAGE_GIVE_9_TITLE (bot giver, int random, faction f)
 // HASH_VALUE D9746E6309B86266
 TEMPLATE_TASK_FORAGE_GIVE_INTRO_1 (bot giver, item i1, int qt1, int ql1, int reward, int timelimit, int random, faction f)
 {
-	(reward > 0 & timelimit = 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1)
 		template_task_forage_give_intro_1_money	[Wenn du $qt1$ $i1$ der Qualität $ql1$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.]
 
-	(reward > 0 & timelimit > 0)
+	(reward > 0 & timelimit = 0)
+		template_task_forage_give_intro_1_money_p	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1)
 		template_task_forage_give_intro_1_money_timed	[Wenn du $qt1$ $i1$ der Qualität $ql1$ sammeln kannst, zahle ich dir dafür  $reward$ Dapper.\n
 			Doch schnell, es ist sehr dringend!]
 
-	(timelimit > 0)
+	(reward > 0 & timelimit > 0)
+		template_task_forage_give_intro_1_money_timed_p	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ sammeln kannst, zahle ich dir dafür  $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1)
 		template_task_forage_give_intro_1_fame_timed	[Wenn du $qt1$ $i1$ der Qualität $ql1$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
 			Doch schnell, es ist sehr dringend!]
 
+	(timelimit > 0)
+		template_task_forage_give_intro_1_fame_timed_p	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(qt1 = 1)
 		template_task_forage_give_intro_1_fame	[Wenn du $qt1$ $i1$ der Qualität $ql1$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein]
+
+		template_task_forage_give_intro_1_fame_p	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein]
 
 }
 
 // HASH_VALUE 1EA88B6671F80809
 TEMPLATE_TASK_FORAGE_GIVE_INTRO_2 (bot giver, item i1, int qt1, int ql1, item i2, int qt2, int ql2, int reward, int timelimit, int random, faction f)
 {
-	(reward > 0 & timelimit = 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 = 1)
 		template_task_forage_give_intro_2_money	[Wenn du $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.]
 
-	(reward > 0 & timelimit > 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 > 1)
+		template_task_forage_give_intro_2_money_sp	[Wenn du $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 > 1 & qt2 = 1)
+		template_task_forage_give_intro_2_money_ps	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0)
+		template_task_forage_give_intro_2_money_pp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 = 1)
 		template_task_forage_give_intro_2_money_timed	[Wenn du $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.\n
 			Doch schnell, es ist sehr dringend!]
 
-	(timelimit > 0)
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 > 1)
+		template_task_forage_give_intro_2_money_timed_sp	[Wenn du $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 > 1 & qt2 = 1)
+		template_task_forage_give_intro_2_money_timed_ps	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0)
+		template_task_forage_give_intro_2_money_timed_pp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1 & qt2 = 1)
 		template_task_forage_give_intro_2_fame_timed	[Wenn du $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$ sammelst, dann werden $f.mda$ $f.member$ dir dafür sehr dankbar sein.\n
 			Doch schnell, es ist sehr dringend!]
 
+	(timelimit > 0 & qt1 = 1 & qt2 > 1)
+		template_task_forage_give_intro_2_fame_timed_sp	[Wenn du $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$ sammelst, dann werden $f.mda$ $f.member$ dir dafür sehr dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 > 1 & qt2 = 1)
+		template_task_forage_give_intro_2_fame_timed_ps	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$ sammelst, dann werden $f.mda$ $f.member$ dir dafür sehr dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0)
+		template_task_forage_give_intro_2_fame_timed_pp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$ sammelst, dann werden $f.mda$ $f.member$ dir dafür sehr dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(qt1 = 1 & qt2 = 1)
 		template_task_forage_give_intro_2_fame	[Wenn du $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$ sammelst, dann werden $f.mda$ $f.member$ dir dafür sehr dankbar sein.]
+
+	(qt1 = 1 & qt2 > 1)
+		template_task_forage_give_intro_2_fame_sp	[Wenn du $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$ sammelst, dann werden $f.mda$ $f.member$ dir dafür sehr dankbar sein.]
+
+	(qt1 > 1 & qt2 = 1)
+		template_task_forage_give_intro_2_fame_ps	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$ sammelst, dann werden $f.mda$ $f.member$ dir dafür sehr dankbar sein.]
+
+		template_task_forage_give_intro_2_fame_pp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$ sammelst, dann werden $f.mda$ $f.member$ dir dafür sehr dankbar sein.]
 
 }
 
 // HASH_VALUE 7700D46327779F2E
 TEMPLATE_TASK_FORAGE_GIVE_INTRO_3 (bot giver, item i1, int qt1, int ql1, item i2, int qt2, int ql2, item i3, int qt3, int ql3, int reward, int timelimit, int random, faction f)
 {
-	(reward > 0 & timelimit = 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 = 1 & qt3 = 1)
 		template_task_forage_give_intro_3_money	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.]
 
-	(reward > 0 & timelimit > 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 = 1 & qt3 > 1)
+		template_task_forage_give_intro_3_money_ssp	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 > 1 & qt3 = 1)
+		template_task_forage_give_intro_3_money_sps	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 > 1 & qt3 > 1)
+		template_task_forage_give_intro_3_money_spp	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 > 1 & qt2 = 1 & qt3 = 1)
+		template_task_forage_give_intro_3_money_pss	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 > 1 & qt2 = 1 & qt3 > 1)
+		template_task_forage_give_intro_3_money_psp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 > 1 & qt2 > 1 & qt3 = 1)
+		template_task_forage_give_intro_3_money_pps	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0)
+		template_task_forage_give_intro_3_money_ppp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 = 1 & qt3 = 1)
 		template_task_forage_give_intro_3_money_timed	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.\n
 			Doch schnell, es ist sehr dringend!]
 
-	(timelimit > 0)
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 = 1 & qt3 > 1)
+		template_task_forage_give_intro_3_money_timed_ssp	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 > 1 & qt3 = 1)
+		template_task_forage_give_intro_3_money_timed_sps	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 > 1 & qt3 > 1)
+		template_task_forage_give_intro_3_money_timed_spp	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 > 1 & qt2 = 1 & qt3 = 1)
+		template_task_forage_give_intro_3_money_timed_pss	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 > 1 & qt2 = 1 & qt3 > 1)
+		template_task_forage_give_intro_3_money_timed_psp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 > 1 & qt2 > 1 & qt3 = 1)
+		template_task_forage_give_intro_3_money_timed_pps	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0)
+		template_task_forage_give_intro_3_money_timed_ppp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ sammeln kannst, zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1 & qt2 = 1 & qt3 = 1)
 		template_task_forage_give_intro_3_fame_timed	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
 			Doch schnell, es ist sehr dringend!]
 
+	(timelimit > 0 & qt1 = 1 & qt2 = 1 & qt3 > 1)
+		template_task_forage_give_intro_3_fame_timed_ssp	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1 & qt2 > 1 & qt3 = 1)
+		template_task_forage_give_intro_3_fame_timed_sps	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1 & qt2 > 1 & qt3 > 1)
+		template_task_forage_give_intro_3_fame_timed_spp	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 > 1 & qt2 = 1 & qt3 = 1)
+		template_task_forage_give_intro_3_fame_timed_pss	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 > 1 & qt2 = 1 & qt3 > 1)
+		template_task_forage_give_intro_3_fame_timed_psp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 > 1 & qt2 > 1 & qt3 = 1)
+		template_task_forage_give_intro_3_fame_timed_pps	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0)
+		template_task_forage_give_intro_3_fame_timed_ppp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(qt1 = 1 & qt2 = 1 & qt3 = 1)
 		template_task_forage_give_intro_3_fame	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein]
+
+	(qt1 = 1 & qt2 = 1 & qt3 > 1)
+		template_task_forage_give_intro_3_fame_ssp	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein]
+
+	(qt1 = 1 & qt2 > 1 & qt3 = 1)
+		template_task_forage_give_intro_3_fame_sps	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein]
+
+	(qt1 = 1 & qt2 > 1 & qt3 > 1)
+		template_task_forage_give_intro_3_fame_spp	[Wenn du $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein]
+
+	(qt1 > 1 & qt2 = 1 & qt3 = 1)
+		template_task_forage_give_intro_3_fame_pss	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein]
+
+	(qt1 > 1 & qt2 = 1 & qt3 > 1)
+		template_task_forage_give_intro_3_fame_psp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein]
+
+	(qt1 > 1 & qt2 > 1 & qt3 = 1)
+		template_task_forage_give_intro_3_fame_pps	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein]
+
+		template_task_forage_give_intro_3_fame_ppp	[Wenn du $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$ sammelst, werden $f.mda$ $f.member$ dir dafür dankbar sein]
 
 }
 
 // HASH_VALUE F126FAEDA01B7DC6
 TEMPLATE_TASK_FORAGE_INTRO_1 (bot giver, item i1, int qt1, int ql1, int reward, int timelimit, int random, faction f)
 {
-	(reward > 0 & timelimit = 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1)
 		template_task_forage_intro_1_money	[Reinige das Land und beseitige $qt1$ $i1$ der Qualität $ql1$, dann zahle ich dir dafür $reward$ Dapper.]
 
-	(reward > 0 & timelimit > 0)
+	(reward > 0 & timelimit = 0)
+		template_task_forage_intro_1_money_p	[Reinige das Land und beseitige $qt1$ $i1.p$ der Qualität $ql1$, dann zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1)
 		template_task_forage_intro_1_money_timed	[Säubere das Land und entferne $qt1$ $i1$ der Qualität $ql1$ , dann zahle ich dir dafür $reward$ Dapper.\n
 			Doch schnell, es ist dringend!]
 
-	(timelimit > 0)
+	(reward > 0 & timelimit > 0)
+		template_task_forage_intro_1_money_timed_p	[Säubere das Land und entferne $qt1$ $i1.p$ der Qualität $ql1$ , dann zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist dringend!]
+
+	(timelimit > 0 & qt1 = 1)
 		template_task_forage_intro_1_fame_timed	[Reinige das Land und beseitige $qt1$ $i1$ der Qualität $ql1$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
 			Doch schnell, es ist dringend!]
 
+	(timelimit > 0)
+		template_task_forage_intro_1_fame_timed_p	[Reinige das Land und beseitige $qt1$ $i1.p$ der Qualität $ql1$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist dringend!]
+
+	(qt1 = 1)
 		template_task_forage_intro_1_fame	[Säubere das Land und entferne $qt1$ $i1$ der Qualität $ql1$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.]
+
+		template_task_forage_intro_1_fame_p	[Säubere das Land und entferne $qt1$ $i1.p$ der Qualität $ql1$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.]
 
 }
 
 // HASH_VALUE 70E7700D75F8C5A9
 TEMPLATE_TASK_FORAGE_INTRO_2 (bot giver, item i1, int qt1, int ql1, item i2, int qt2, int ql2, int reward, int timelimit, int random, faction f)
 {
-	(reward > 0 & timelimit = 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 = 1)
 		template_task_forage_intro_2_money	[Reinige das Land und beseitige $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$, dann zahle ich dir dafür $reward$ Dapper.]
 
-	(reward > 0 & timelimit > 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 > 1)
+		template_task_forage_intro_2_money_sp	[Reinige das Land und beseitige $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$, dann zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 > 1 & qt2 = 1)
+		template_task_forage_intro_2_money_ps	[Reinige das Land und beseitige $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$, dann zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0)
+		template_task_forage_intro_2_money_pp	[Reinige das Land und beseitige $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$, dann zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 = 1)
 		template_task_forage_intro_2_money_timed	[Säubere das Land und entferne $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$, dann zahle ich dir dafür $reward$ Dapper.\n
 			Doch schnell, es ist sehr dringend!]
 
-	(timelimit > 0)
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 > 1)
+		template_task_forage_intro_2_money_timed_sp	[Säubere das Land und entferne $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$, dann zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 > 1 & qt2 = 1)
+		template_task_forage_intro_2_money_timed_ps	[Säubere das Land und entferne $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$, dann zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0)
+		template_task_forage_intro_2_money_timed_pp	[Säubere das Land und entferne $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$, dann zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1 & qt2 = 1)
 		template_task_forage_intro_2_fame_timed	[Reinige das Land und beseitige  $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein. \n
 			Doch schnell, es ist sehr dringend!]
 
+	(timelimit > 0 & qt1 = 1 & qt2 > 1)
+		template_task_forage_intro_2_fame_timed_sp	[Reinige das Land und beseitige  $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein. \n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 > 1 & qt2 = 1)
+		template_task_forage_intro_2_fame_timed_ps	[Reinige das Land und beseitige  $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein. \n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0)
+		template_task_forage_intro_2_fame_timed_pp	[Reinige das Land und beseitige  $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein. \n
+			Doch schnell, es ist sehr dringend!]
+
+	(qt1 = 1 & qt2 = 1)
 		template_task_forage_intro_2_fame	[Säubere das Land und entferne $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.]
+
+	(qt1 = 1 & qt2 > 1)
+		template_task_forage_intro_2_fame_sp	[Säubere das Land und entferne $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.]
+
+	(qt1 > 1 & qt2 = 1)
+		template_task_forage_intro_2_fame_ps	[Säubere das Land und entferne $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.]
+
+		template_task_forage_intro_2_fame_pp	[Säubere das Land und entferne $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.]
 
 }
 
 // HASH_VALUE 7F8410776E552043
 TEMPLATE_TASK_FORAGE_INTRO_3 (bot giver, item i1, int qt1, int ql1, item i2, int qt2, int ql2, item i3, int qt3, int ql3, int reward, int timelimit, int random, faction f)
 {
-	(reward > 0 & timelimit = 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 = 1 & qt3 = 1)
 		template_task_forage_intro_3_money	[Reinige das Land und beseitige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$, dann zahle ich dir dafür $reward$ Dapper.]
 
-	(reward > 0 & timelimit > 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 = 1 & qt3 > 1)
+		template_task_forage_intro_3_money_ssp	[Reinige das Land und beseitige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$, dann zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 > 1 & qt3 = 1)
+		template_task_forage_intro_3_money_sps	[Reinige das Land und beseitige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$, dann zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 > 1 & qt3 > 1)
+		template_task_forage_intro_3_money_spp	[Reinige das Land und beseitige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$, dann zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 > 1 & qt2 = 1 & qt3 = 1)
+		template_task_forage_intro_3_money_pss	[Reinige das Land und beseitige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$, dann zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 > 1 & qt2 = 1 & qt3 > 1)
+		template_task_forage_intro_3_money_psp	[Reinige das Land und beseitige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$, dann zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 > 1 & qt2 > 1 & qt3 = 1)
+		template_task_forage_intro_3_money_pps	[Reinige das Land und beseitige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$, dann zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0)
+		template_task_forage_intro_3_money_ppp	[Reinige das Land und beseitige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$, dann zahle ich dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 = 1 & qt3 = 1)
 		template_task_forage_intro_3_money_timed	[Säubere das Land und entferne $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$, dann zahle ich dir dafür $reward$ Dapper.\n
 			Doch schnell, es ist sehr dringend!]
 
-	(timelimit > 0)
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 = 1 & qt3 > 1)
+		template_task_forage_intro_3_money_timed_ssp	[Säubere das Land und entferne $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$, dann zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 > 1 & qt3 = 1)
+		template_task_forage_intro_3_money_timed_sps	[Säubere das Land und entferne $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$, dann zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 > 1 & qt3 > 1)
+		template_task_forage_intro_3_money_timed_spp	[Säubere das Land und entferne $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$, dann zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 > 1 & qt2 = 1 & qt3 = 1)
+		template_task_forage_intro_3_money_timed_pss	[Säubere das Land und entferne $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$, dann zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 > 1 & qt2 = 1 & qt3 > 1)
+		template_task_forage_intro_3_money_timed_psp	[Säubere das Land und entferne $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$, dann zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 > 1 & qt2 > 1 & qt3 = 1)
+		template_task_forage_intro_3_money_timed_pps	[Säubere das Land und entferne $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$, dann zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0)
+		template_task_forage_intro_3_money_timed_ppp	[Säubere das Land und entferne $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$, dann zahle ich dir dafür $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1 & qt2 = 1 & qt3 = 1)
 		template_task_forage_intro_3_fame_timed	[Reinige das Land und beseitige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
 			Doch schnell, es ist sehr dringend!]
 
+	(timelimit > 0 & qt1 = 1 & qt2 = 1 & qt3 > 1)
+		template_task_forage_intro_3_fame_timed_ssp	[Reinige das Land und beseitige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1 & qt2 > 1 & qt3 = 1)
+		template_task_forage_intro_3_fame_timed_sps	[Reinige das Land und beseitige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1 & qt2 > 1 & qt3 > 1)
+		template_task_forage_intro_3_fame_timed_spp	[Reinige das Land und beseitige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 > 1 & qt2 = 1 & qt3 = 1)
+		template_task_forage_intro_3_fame_timed_pss	[Reinige das Land und beseitige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 > 1 & qt2 = 1 & qt3 > 1)
+		template_task_forage_intro_3_fame_timed_psp	[Reinige das Land und beseitige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 > 1 & qt2 > 1 & qt3 = 1)
+		template_task_forage_intro_3_fame_timed_pps	[Reinige das Land und beseitige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0)
+		template_task_forage_intro_3_fame_timed_ppp	[Reinige das Land und beseitige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(qt1 = 1 & qt2 = 1 & qt3 = 1)
 		template_task_forage_intro_3_fame	[Säubere das Land und entferne $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.]
+
+	(qt1 = 1 & qt2 = 1 & qt3 > 1)
+		template_task_forage_intro_3_fame_ssp	[Säubere das Land und entferne $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.]
+
+	(qt1 = 1 & qt2 > 1 & qt3 = 1)
+		template_task_forage_intro_3_fame_sps	[Säubere das Land und entferne $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.]
+
+	(qt1 = 1 & qt2 > 1 & qt3 > 1)
+		template_task_forage_intro_3_fame_spp	[Säubere das Land und entferne $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.]
+
+	(qt1 > 1 & qt2 = 1 & qt3 = 1)
+		template_task_forage_intro_3_fame_pss	[Säubere das Land und entferne $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.]
+
+	(qt1 > 1 & qt2 = 1 & qt3 > 1)
+		template_task_forage_intro_3_fame_psp	[Säubere das Land und entferne $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.]
+
+	(qt1 > 1 & qt2 > 1 & qt3 = 1)
+		template_task_forage_intro_3_fame_pps	[Säubere das Land und entferne $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.]
+
+		template_task_forage_intro_3_fame_ppp	[Säubere das Land und entferne $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$, dann werden $f.mda$ $f.member$ dir dafür dankbar sein.]
 
 }
 
@@ -60956,18 +63166,32 @@ TEMPLATE_TASK_GIVE_ITEM_9_TITLE (bot giver, place region, int random, faction f)
 // HASH_VALUE A119FCC581CC898A
 TEMPLATE_TASK_GIVE_ITEM_INTRO_1 (bot giver, item i1, int qt1, bot dest1, int reward, place region, int timelimit, int random, faction f)
 {
-	(reward > 0 & timelimit = 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1)
 		template_task_give_item_intro_1_money	[Gehe nach $region$ und übergib dort $qt1$ $i1$ an $dest1$. Ich zahle dir dafür $reward$ Dapper.]
 
-	(reward > 0 & timelimit > 0)
+	(reward > 0 & timelimit = 0)
+		template_task_give_item_intro_1_money_p	[Gehe nach $region$ und übergib dort $qt1$ $i1.p$ an $dest1$. Ich zahle dir dafür $reward$ Dapper.]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1)
 		template_task_give_item_intro_1_money_timed	[Gehe nach $region$ und übergib dort $qt1$ $i1$ an $dest1$. Ich zahle dir dafür $reward$ Dapper\n
 			Doch beeil dich, es ist sehr dringend!]
 
-	(timelimit > 0)
+	(reward > 0 & timelimit > 0)
+		template_task_give_item_intro_1_money_timed_p	[Gehe nach $region$ und übergib dort $qt1$ $i1.p$ an $dest1$. Ich zahle dir dafür $reward$ Dapper\n
+			Doch beeil dich, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1)
 		template_task_give_item_intro_1_fame_timed	[Gehe nach $region$ und übergib dort $qt1$ $i1$ an $dest1$. $f.mda$ $f.member$ werden dir dafür dankbar sein.\n
 			Doch beeil dich, es ist sehr dringend!]
 
+	(timelimit > 0)
+		template_task_give_item_intro_1_fame_timed_p	[Gehe nach $region$ und übergib dort $qt1$ $i1.p$ an $dest1$. $f.mda$ $f.member$ werden dir dafür dankbar sein.\n
+			Doch beeil dich, es ist sehr dringend!]
+
+	(qt1 = 1)
 		template_task_give_item_intro_1_fame	[Gehe nach $region$ und übergib dort $qt1$ $i1$ an $dest1$. $f.mda$ $f.member$ werden dir dafür dankbar sein.]
+
+		template_task_give_item_intro_1_fame_p	[Gehe nach $region$ und übergib dort $qt1$ $i1.p$ an $dest1$. $f.mda$ $f.member$ werden dir dafür dankbar sein.]
 
 }
 
@@ -62470,54 +64694,208 @@ TEMPLATE_TASK_LOOT_GIVE_9_TITLE (bot giver, int random, faction f)
 // HASH_VALUE 144974F732A22296
 TEMPLATE_TASK_LOOT_GIVE_INTRO_1 (bot giver, item i1, int qt1, int ql1, int reward, int timelimit, int random, faction f)
 {
-	(reward > 0 & timelimit = 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1)
 		template_task_loot_give_intro_1_money	[Ich benötige $qt1$ $i1$ der Qualiät $ql1$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.]
 
-	(reward > 0 & timelimit > 0)
+	(reward > 0 & timelimit = 0)
+		template_task_loot_give_intro_1_money_p	[Ich benötige $qt1$ $i1.p$ der Qualiät $ql1$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1)
 		template_task_loot_give_intro_1_money_timed	[Ich benötige $qt1$ $i1$ der Qualiät $ql1$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.\n
 			Doch schnell, es ist sehr dringend!]
 
-	(timelimit > 0)
+	(reward > 0 & timelimit > 0)
+		template_task_loot_give_intro_1_money_timed_p	[Ich benötige $qt1$ $i1.p$ der Qualiät $ql1$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1)
 		template_task_loot_give_intro_1_fame_timed	[Ich benötige $qt1$ $i1$ der Qualiät $ql1$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.\n
 			Doch schnell, es ist sehr dringend!]
 
+	(timelimit > 0)
+		template_task_loot_give_intro_1_fame_timed_p	[Ich benötige $qt1$ $i1.p$ der Qualiät $ql1$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(qt1 = 1)
 		template_task_loot_give_intro_1_fame	[Ich benötige $qt1$ $i1$ der Qualiät $ql1$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.]
+
+		template_task_loot_give_intro_1_fame_p	[Ich benötige $qt1$ $i1.p$ der Qualiät $ql1$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.]
 
 }
 
 // HASH_VALUE 5E13C2ABA74066C3
 TEMPLATE_TASK_LOOT_GIVE_INTRO_2 (bot giver, item i1, int qt1, int ql1, item i2, int qt2, int ql2, int reward, int timelimit, int random, faction f)
 {
-	(reward > 0 & timelimit = 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 = 1)
 		template_task_loot_give_intro_2_money	[Ich benötige $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.]
 
-	(reward > 0 & timelimit > 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 > 1)
+		template_task_loot_give_intro_2_money_sp	[Ich benötige $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 > 1 & qt2 = 1)
+		template_task_loot_give_intro_2_money_ps	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0)
+		template_task_loot_give_intro_2_money_pp	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 = 1)
 		template_task_loot_give_intro_2_money_timed	[Ich benötige $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.\n
 			Doch schnell, es ist sehr dringend!]
 
-	(timelimit > 0)
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 > 1)
+		template_task_loot_give_intro_2_money_timed_sp	[Ich benötige $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 > 1 & qt2 = 1)
+		template_task_loot_give_intro_2_money_timed_ps	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0)
+		template_task_loot_give_intro_2_money_timed_pp	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1 & qt2 = 1)
 		template_task_loot_give_intro_2_fame_timed	[Ich benötige $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.\n
 			Doch schnell, es ist sehr dringend!]
 
+	(timelimit > 0 & qt1 = 1 & qt2 > 1)
+		template_task_loot_give_intro_2_fame_timed_sp	[Ich benötige $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 > 1 & qt2 = 1)
+		template_task_loot_give_intro_2_fame_timed_ps	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0)
+		template_task_loot_give_intro_2_fame_timed_pp	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(qt1 = 1 & qt2 = 1)
 		template_task_loot_give_intro_2_fame	[Ich benötige $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.]
+
+	(qt1 = 1 & qt2 > 1)
+		template_task_loot_give_intro_2_fame_sp	[Ich benötige $qt1$ $i1$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.]
+
+	(qt1 > 1 & qt2 = 1)
+		template_task_loot_give_intro_2_fame_ps	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2$ der Qualität $ql2$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.]
+
+		template_task_loot_give_intro_2_fame_pp	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$ und $qt2$ $i2.p$ der Qualität $ql2$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.]
 
 }
 
 // HASH_VALUE 42C284CE44D35182
 TEMPLATE_TASK_LOOT_GIVE_INTRO_3 (bot giver, item i1, int qt1, int ql1, item i2, int qt2, int ql2, item i3, int qt3, int ql3, int reward, int timelimit, int random, faction f)
 {
-	(reward > 0 & timelimit = 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 = 1 & qt3 = 1)
 		template_task_loot_give_intro_3_money	[Ich benötige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.]
 
-	(reward > 0 & timelimit > 0)
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 = 1 & qt3 > 1)
+		template_task_loot_give_intro_3_money_ssp	[Ich benötige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 > 1 & qt3 = 1)
+		template_task_loot_give_intro_3_money_sps	[Ich benötige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 = 1 & qt2 > 1 & qt3 > 1)
+		template_task_loot_give_intro_3_money_spp	[Ich benötige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 > 1 & qt2 = 1 & qt3 = 1)
+		template_task_loot_give_intro_3_money_pss	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 > 1 & qt2 = 1 & qt3 > 1)
+		template_task_loot_give_intro_3_money_psp	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0 & qt1 > 1 & qt2 > 1 & qt3 = 1)
+		template_task_loot_give_intro_3_money_pps	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.]
+
+	(reward > 0 & timelimit = 0)
+		template_task_loot_give_intro_3_money_ppp	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 = 1 & qt3 = 1)
 		template_task_loot_give_intro_3_money_timed	[Ich benötige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.\n
 			Doch schnell, es ist sehr dringend!]
 
-	(timelimit > 0)
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 = 1 & qt3 > 1)
+		template_task_loot_give_intro_3_money_timed_ssp	[Ich benötige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 > 1 & qt3 = 1)
+		template_task_loot_give_intro_3_money_timed_sps	[Ich benötige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 = 1 & qt2 > 1 & qt3 > 1)
+		template_task_loot_give_intro_3_money_timed_spp	[Ich benötige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 > 1 & qt2 = 1 & qt3 = 1)
+		template_task_loot_give_intro_3_money_timed_pss	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 > 1 & qt2 = 1 & qt3 > 1)
+		template_task_loot_give_intro_3_money_timed_psp	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0 & qt1 > 1 & qt2 > 1 & qt3 = 1)
+		template_task_loot_give_intro_3_money_timed_pps	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(reward > 0 & timelimit > 0)
+		template_task_loot_give_intro_3_money_timed_ppp	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$. Wenn Du mir welche bringst, zahle ich Dir $reward$ Dapper.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1 & qt2 = 1 & qt3 = 1)
 		template_task_loot_give_intro_3_fame_timed	[Ich benötige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.\n
 			Doch schnell, es ist sehr dringend!]
 
+	(timelimit > 0 & qt1 = 1 & qt2 = 1 & qt3 > 1)
+		template_task_loot_give_intro_3_fame_timed_ssp	[Ich benötige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1 & qt2 > 1 & qt3 = 1)
+		template_task_loot_give_intro_3_fame_timed_sps	[Ich benötige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 = 1 & qt2 > 1 & qt3 > 1)
+		template_task_loot_give_intro_3_fame_timed_spp	[Ich benötige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 > 1 & qt2 = 1 & qt3 = 1)
+		template_task_loot_give_intro_3_fame_timed_pss	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 > 1 & qt2 = 1 & qt3 > 1)
+		template_task_loot_give_intro_3_fame_timed_psp	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0 & qt1 > 1 & qt2 > 1 & qt3 = 1)
+		template_task_loot_give_intro_3_fame_timed_pps	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(timelimit > 0)
+		template_task_loot_give_intro_3_fame_timed_ppp	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.\n
+			Doch schnell, es ist sehr dringend!]
+
+	(qt1 = 1 & qt2 = 1 & qt3 = 1)
 		template_task_loot_give_intro_3_fame	[Ich benötige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.]
+
+	(qt1 = 1 & qt2 = 1 & qt3 > 1)
+		template_task_loot_give_intro_3_fame_ssp	[Ich benötige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.]
+
+	(qt1 = 1 & qt2 > 1 & qt3 = 1)
+		template_task_loot_give_intro_3_fame_sps	[Ich benötige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.]
+
+	(qt1 = 1 & qt2 > 1 & qt3 > 1)
+		template_task_loot_give_intro_3_fame_spp	[Ich benötige $qt1$ $i1$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.]
+
+	(qt1 > 1 & qt2 = 1 & qt3 = 1)
+		template_task_loot_give_intro_3_fame_pss	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.]
+
+	(qt1 > 1 & qt2 = 1 & qt3 > 1)
+		template_task_loot_give_intro_3_fame_psp	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.]
+
+	(qt1 > 1 & qt2 > 1 & qt3 = 1)
+		template_task_loot_give_intro_3_fame_pps	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3$ der Qualität $ql3$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.]
+
+		template_task_loot_give_intro_3_fame_ppp	[Ich benötige $qt1$ $i1.p$ der Qualität $ql1$, $qt2$ $i2.p$ der Qualität $ql2$ und $qt3$ $i3.p$ der Qualität $ql3$. Wenn Du mir welche bringst, werden $f.mda$ $f.member$ Dir sehr dankbar sein.]
 
 }
 
